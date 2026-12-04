@@ -1,79 +1,79 @@
 {
   "schemaVersion": 4,
   "date": "2026-12-04",
-  "generatedAt": "2026-12-04T15:30:01.208Z",
-  "templateId": "recovery-side-control-frames",
-  "planId": "F4-2026-12-04-recovery-side-control-frames",
+  "generatedAt": "2026-12-04T17:39:21.718Z",
+  "templateId": "skill-mixed-combat-angle-reset",
+  "planId": "F4-2026-12-04-skill-mixed-combat-angle-reset",
   "programVersion": "2026-11-25-v4.7",
-  "title": "LIGHT MAT DAY · FRAME EARLY, FOLLOW THE SWEEP",
-  "featuredMode": "Easy movement → side-control prevention → butterfly sweep follow-through",
-  "emphasis": "Keep this conversational. Solve two transitions without loading up: get your frames back before the pin settles, and finish a sweep by arriving balanced on top.",
+  "title": "FIGHTER · STRIKE, ENTER, SWEEP, RESET",
+  "featuredMode": "Southpaw striking · throw entries · butterfly guard · dynamic strength",
+  "emphasis": "Change angles without losing your base. Keep technique crisp; reach RPE 7–8 only in the work rounds. Do not stack this on top of a completed session.",
   "ignition": {
-    "id": "REC-EASY-HIP-ESCAPE",
-    "name": "Easy Walk and Hip Escapes",
+    "id": "MIX-PIVOT-PREP",
+    "name": "Move, Step and Pivot",
     "category": "mobility",
     "reps": "TIMED",
-    "timeSeconds": 180,
-    "time": "3:00",
+    "timeSeconds": 300,
+    "time": "5:00",
     "setupSeconds": 0,
     "restSeconds": 0,
     "timerMode": "exercise",
-    "prescription": "Walk easily for 1 minute, then do 2 minutes of slow alternating hip escapes. The clip shows the hip escape; keep the range comfortable and the pace easy.",
-    "home": "Walk easily for 1 minute, then do 2 minutes of slow alternating hip escapes. The clip shows the hip escape; keep the range comfortable and the pace easy.",
-    "away": "Walk easily for 1 minute, then do 2 minutes of slow alternating hip escapes. The clip shows the hip escape; keep the range comfortable and the pace easy.",
-    "cue": "Make space with your hips, not by pushing hard with your arm.",
-    "equipment": "Mat or padded floor",
+    "prescription": "Move easily for 2 minutes. For 3 minutes, alternate short southpaw step-and-return patterns with small pivots. The clip shows the pivot.",
+    "home": "Move easily for 2 minutes. For 3 minutes, alternate short southpaw step-and-return patterns with small pivots. The clip shows the pivot.",
+    "away": "Move easily for 2 minutes. For 3 minutes, alternate short southpaw step-and-return patterns with small pivots. The clip shows the pivot.",
+    "cue": "Right lead; don’t cross your feet.",
     "media": {
       "type": "youtube",
-      "videoId": "wtCzrVAECfQ",
-      "sourceUrl": "https://www.youtube.com/watch?v=wtCzrVAECfQ",
-      "thumbnailUrl": "https://i.ytimg.com/vi/wtCzrVAECfQ/hqdefault.jpg",
-      "sourceName": "BJJ Basics · Hip escape / shrimp"
-    }
+      "videoId": "HYWoU7zftag",
+      "sourceUrl": "https://www.youtube.com/watch?v=HYWoU7zftag",
+      "thumbnailUrl": "https://i.ytimg.com/vi/HYWoU7zftag/hqdefault.jpg",
+      "sourceName": "Boxing footwork · Pivot"
+    },
+    "equipment": "Mat or clear open floor"
   },
   "deposits": [
     {
       "label": "A",
-      "title": "SKILL · EARLY FRAMES FROM BOTTOM SIDE CONTROL",
+      "title": "STRIKING · SOUTHPAW RHYTHM",
       "role": "skill",
       "rounds": 1,
-      "effort": "One uninterrupted 8-minute block; about 4 minutes each side. Solo or cooperative partner only.",
+      "effort": "6 minutes continuous; start loose.",
       "exercises": [
         {
-          "id": "REC-EARLY-ELBOW-RECOVERY",
-          "name": "Early Americana Prevention → Guard Recovery",
+          "id": "MIX-SOUTHPAW-12-ANGLE",
+          "name": "Southpaw 1–2 → Angle Out",
           "category": "martial",
           "reps": "TIMED",
-          "timeSeconds": 480,
-          "time": "8:00",
+          "timeSeconds": 360,
+          "time": "6:00",
           "setupSeconds": 0,
           "restSeconds": 0,
           "timerMode": "exercise",
-          "prescription": "Start before the wrist is pinned. Rehearse reconnecting the elbow toward your ribs, rebuilding a comfortable frame and making room to recover guard. Use about 4 minutes per side inside one timer. Solo or with a cooperative partner; do not load the shoulder, apply the lock or drill late escapes. Tap and reset if a partner catches the lock. The clip demonstrates Americana defense; use it to spot the elbow position, not to train through pressure.",
-          "home": "Start before the wrist is pinned. Rehearse reconnecting the elbow toward your ribs, rebuilding a comfortable frame and making room to recover guard. Use about 4 minutes per side inside one timer. Solo or with a cooperative partner; do not load the shoulder, apply the lock or drill late escapes. Tap and reset if a partner catches the lock. The clip demonstrates Americana defense; use it to spot the elbow position, not to train through pressure.",
-          "away": "Start before the wrist is pinned. Rehearse reconnecting the elbow toward your ribs, rebuilding a comfortable frame and making room to recover guard. Use about 4 minutes per side inside one timer. Solo or with a cooperative partner; do not load the shoulder, apply the lock or drill late escapes. Tap and reset if a partner catches the lock. The clip demonstrates Americana defense; use it to spot the elbow position, not to train through pressure.",
-          "cue": "Recover the elbow before the wrist gets stuck.",
-          "equipment": "Mat or padded floor",
+          "prescription": "Right jab, left cross, small pivot, stance reset. First 2 minutes easy; build a crisp rhythm for 4 minutes. The clip shows bag mechanics; use your southpaw stance.",
+          "home": "Right jab, left cross, small pivot, stance reset. First 2 minutes easy; build a crisp rhythm for 4 minutes. The clip shows bag mechanics; use your southpaw stance.",
+          "away": "Right jab, left cross, small pivot, stance reset. First 2 minutes easy; build a crisp rhythm for 4 minutes. The clip shows bag mechanics; use your southpaw stance.",
+          "cue": "Reset before the next combination.",
           "media": {
             "type": "youtube",
-            "videoId": "FNyL93v5fGs",
-            "sourceUrl": "https://www.youtube.com/watch?v=FNyL93v5fGs",
-            "thumbnailUrl": "https://i.ytimg.com/vi/FNyL93v5fGs/hqdefault.jpg",
-            "sourceName": "Lachlan Giles · Defending the Americana"
-          }
+            "videoId": "sSLFXjUSTXw",
+            "sourceUrl": "https://www.youtube.com/watch?v=sSLFXjUSTXw",
+            "thumbnailUrl": "https://i.ytimg.com/vi/sSLFXjUSTXw/hqdefault.jpg",
+            "sourceName": "Tony Jeffries · Heavy-bag mechanics"
+          },
+          "equipment": "Bag or open floor"
         }
       ]
     },
     {
       "label": "B",
-      "title": "SKILL · FOLLOW THE BUTTERFLY SWEEP",
+      "title": "GRAPPLING · ENTRY AND FOLLOW-THROUGH",
       "role": "skill",
       "rounds": 1,
-      "effort": "One relaxed 4-minute block; no speed, load or rep target.",
+      "effort": "Two uninterrupted drills.",
       "exercises": [
         {
-          "id": "REC-BUTTERFLY-FOLLOW",
-          "name": "Butterfly Sweep → Settle on Top",
+          "id": "MIX-JUDO-SHADOW-ENTRY",
+          "name": "Solo Throw-Entry Footwork",
           "category": "martial",
           "reps": "TIMED",
           "timeSeconds": 240,
@@ -81,29 +81,171 @@
           "setupSeconds": 0,
           "restSeconds": 0,
           "timerMode": "exercise",
-          "prescription": "Start after the off-balance: shadow coming up with the sweep and settling on a stable base for two breaths, then reset. If solo, rehearse just the come-up on the mat; if partnered, make it cooperative with no live rounds. The clip shows the butterfly sweep and top transition, not a prescription to copy a different grip.",
-          "home": "Start after the off-balance: shadow coming up with the sweep and settling on a stable base for two breaths, then reset. If solo, rehearse just the come-up on the mat; if partnered, make it cooperative with no live rounds. The clip shows the butterfly sweep and top transition, not a prescription to copy a different grip.",
-          "away": "Start after the off-balance: shadow coming up with the sweep and settling on a stable base for two breaths, then reset. If solo, rehearse just the come-up on the mat; if partnered, make it cooperative with no live rounds. The clip shows the butterfly sweep and top transition, not a prescription to copy a different grip.",
-          "cue": "Count it only when you arrive balanced on top.",
-          "equipment": "Mat or padded floor",
+          "prescription": "Use a familiar shadow turn-entry: step in, turn to a stable base, pause and step out. About 2 minutes each direction on one timer. No load, lift, drop or throw.",
+          "home": "Use a familiar shadow turn-entry: step in, turn to a stable base, pause and step out. About 2 minutes each direction on one timer. No load, lift, drop or throw.",
+          "away": "Use a familiar shadow turn-entry: step in, turn to a stable base, pause and step out. About 2 minutes each direction on one timer. No load, lift, drop or throw.",
+          "cue": "Own your balance before adding speed.",
           "media": {
             "type": "youtube",
-            "videoId": "nYdoNA38q30",
-            "sourceUrl": "https://www.youtube.com/watch?v=nYdoNA38q30",
-            "thumbnailUrl": "https://i.ytimg.com/vi/nYdoNA38q30/hqdefault.jpg",
-            "sourceName": "Marcelo Garcia · Butterfly sweep from open guard"
-          }
+            "videoId": "87Ox-dF9X4Y",
+            "sourceUrl": "https://www.youtube.com/watch?v=87Ox-dF9X4Y",
+            "thumbnailUrl": "https://i.ytimg.com/vi/87Ox-dF9X4Y/hqdefault.jpg",
+            "sourceName": "Solo judo footwork · Shadow uchikomi"
+          },
+          "equipment": "Mat or clear open floor"
+        },
+        {
+          "id": "MIX-BUTTERFLY-FOLLOW",
+          "name": "Arm Drag → Butterfly Sweep → Settle",
+          "category": "martial",
+          "reps": "TIMED",
+          "timeSeconds": 300,
+          "time": "5:00",
+          "setupSeconds": 0,
+          "restSeconds": 0,
+          "timerMode": "exercise",
+          "prescription": "Switch sides once. With a cooperative partner, use your familiar arm drag to butterfly sweep and follow to a balanced top position for two breaths. Solo, rehearse the drag motion and controlled come-up.",
+          "home": "Switch sides once. With a cooperative partner, use your familiar arm drag to butterfly sweep and follow to a balanced top position for two breaths. Solo, rehearse the drag motion and controlled come-up.",
+          "away": "Switch sides once. With a cooperative partner, use your familiar arm drag to butterfly sweep and follow to a balanced top position for two breaths. Solo, rehearse the drag motion and controlled come-up.",
+          "cue": "The sweep ends when you arrive balanced on top.",
+          "media": {
+            "type": "youtube",
+            "videoId": "pd9Xnw767hU",
+            "sourceUrl": "https://www.youtube.com/watch?v=pd9Xnw767hU",
+            "thumbnailUrl": "https://i.ytimg.com/vi/pd9Xnw767hU/hqdefault.jpg",
+            "sourceName": "Robson Moura · No-gi arm drag to butterfly sweep"
+          },
+          "equipment": "Mat or clear open floor"
+        }
+      ]
+    },
+    {
+      "label": "C",
+      "title": "DYNAMIC STRENGTH · HINGE AND BASE",
+      "role": "strength",
+      "rounds": 2,
+      "effort": "Two rounds. Familiar load; leave 3 clean reps in reserve.",
+      "exercises": [
+        {
+          "id": "MIX-KB-SWING",
+          "name": "Two-Hand Kettlebell Swing",
+          "category": "strength",
+          "reps": "6",
+          "timeSeconds": 40,
+          "time": "0:40",
+          "setupSeconds": 10,
+          "restSeconds": 40,
+          "timerMode": "exercise",
+          "prescription": "Do 6 crisp swings with a familiar bell. The window is pacing only. Stop if speed or form drops.",
+          "home": "Do 6 crisp swings with a familiar bell. The window is pacing only. Stop if speed or form drops.",
+          "away": "If no kettlebell or unfamiliar, do 6 unloaded hip hinges.",
+          "cue": "Fast hips; clean park.",
+          "media": {
+            "type": "youtube",
+            "videoId": "1cVT3ee9mgU",
+            "sourceUrl": "https://www.youtube.com/watch?v=1cVT3ee9mgU",
+            "thumbnailUrl": "https://i.ytimg.com/vi/1cVT3ee9mgU/hqdefault.jpg",
+            "sourceName": "StrongFirst · Two-hand swing"
+          },
+          "equipment": "Kettlebell"
+        },
+        {
+          "id": "MIX-GOBLET-REVERSE-LUNGE",
+          "name": "Goblet Reverse Lunge",
+          "category": "strength",
+          "reps": "4/SIDE",
+          "timeSeconds": 50,
+          "time": "0:50",
+          "setupSeconds": 10,
+          "restSeconds": 30,
+          "timerMode": "exercise",
+          "prescription": "Alternate 4 reverse lunges per side. Hold a familiar kettlebell or dumbbell in a goblet hold. The window is pacing only.",
+          "home": "Alternate 4 reverse lunges per side. Hold a familiar kettlebell or dumbbell in a goblet hold. The window is pacing only.",
+          "away": "Do 4 bodyweight reverse lunges per side.",
+          "cue": "Finish each rep balanced.",
+          "media": {
+            "type": "youtube",
+            "videoId": "YKJyUkMfjjE",
+            "sourceUrl": "https://www.youtube.com/watch?v=YKJyUkMfjjE",
+            "thumbnailUrl": "https://i.ytimg.com/vi/YKJyUkMfjjE/hqdefault.jpg",
+            "sourceName": "Vie Athletics · Goblet reverse lunge"
+          },
+          "equipment": "Kettlebell or dumbbell"
+        }
+      ]
+    },
+    {
+      "label": "D",
+      "title": "HARD ROUNDS · BOXING",
+      "role": "conditioning",
+      "rounds": 2,
+      "effort": "2:00 work + 1:00 reset. RPE 7–8.",
+      "exercises": [
+        {
+          "id": "MIX-BOX-ROUND",
+          "name": "Bag or Shadow · Strike and Exit",
+          "category": "martial",
+          "reps": "TIMED",
+          "timeSeconds": 120,
+          "time": "2:00",
+          "setupSeconds": 0,
+          "restSeconds": 60,
+          "timerMode": "exercise",
+          "prescription": "Round 1: right jab, left cross, angle out. Round 2: alternate that combination with a double jab and reset. Brisk feet, crisp punches, no max bag force.",
+          "home": "Round 1: right jab, left cross, angle out. Round 2: alternate that combination with a double jab and reset. Brisk feet, crisp punches, no max bag force.",
+          "away": "Round 1: right jab, left cross, angle out. Round 2: alternate that combination with a double jab and reset. Brisk feet, crisp punches, no max bag force.",
+          "cue": "Finish each exchange balanced.",
+          "media": {
+            "type": "youtube",
+            "videoId": "sSLFXjUSTXw",
+            "sourceUrl": "https://www.youtube.com/watch?v=sSLFXjUSTXw",
+            "thumbnailUrl": "https://i.ytimg.com/vi/sSLFXjUSTXw/hqdefault.jpg",
+            "sourceName": "Tony Jeffries · Heavy-bag mechanics"
+          },
+          "equipment": "Bag or open floor"
+        }
+      ]
+    },
+    {
+      "label": "E",
+      "title": "HARD ROUNDS · GRAPPLING MOVEMENT",
+      "role": "conditioning",
+      "rounds": 2,
+      "effort": "2:00 work + 1:00 reset. Build pace without forcing it.",
+      "exercises": [
+        {
+          "id": "MIX-MAT-ROUND",
+          "name": "Butterfly Come-Up and Reset",
+          "category": "martial",
+          "reps": "TIMED",
+          "timeSeconds": 120,
+          "time": "2:00",
+          "setupSeconds": 0,
+          "restSeconds": 60,
+          "timerMode": "exercise",
+          "prescription": "Round 1: repeat the seated butterfly-to-top come-up and settle before resetting. Round 2: alternate directions and make the resets quicker without skipping the stable finish. The clip shows the sweep, not the conditioning format. Solo or cooperative only; no hard throws, live scrambles or submissions.",
+          "home": "Round 1: repeat the seated butterfly-to-top come-up and settle before resetting. Round 2: alternate directions and make the resets quicker without skipping the stable finish. The clip shows the sweep, not the conditioning format. Solo or cooperative only; no hard throws, live scrambles or submissions.",
+          "away": "Round 1: repeat the seated butterfly-to-top come-up and settle before resetting. Round 2: alternate directions and make the resets quicker without skipping the stable finish. The clip shows the sweep, not the conditioning format. Solo or cooperative only; no hard throws, live scrambles or submissions.",
+          "cue": "Build effort through movement, not force on a partner.",
+          "media": {
+            "type": "youtube",
+            "videoId": "pd9Xnw767hU",
+            "sourceUrl": "https://www.youtube.com/watch?v=pd9Xnw767hU",
+            "thumbnailUrl": "https://i.ytimg.com/vi/pd9Xnw767hU/hqdefault.jpg",
+            "sourceName": "Robson Moura · No-gi arm drag to butterfly sweep"
+          },
+          "equipment": "Mat or clear open floor"
         }
       ]
     }
   ],
-  "totalSeconds": 900,
-  "additionalTitle": "TODAY’S MAT BLOCKS",
+  "totalSeconds": 2280,
+  "additionalTitle": "TODAY’S MIXED WORK",
   "levels": {
-    "floor": "10:00 · 2 min easy prep + 8 min uninterrupted early-frame work",
-    "standard": "15:00 · easy, continuous technique",
-    "bonus": "None required. No hard rounds, power work or lifting today."
+    "floor": "10:00 · 2 min prep + 3 min southpaw 1–2 and pivot + 2 min shadow throw entries + 2 min butterfly come-up + 1 min unloaded hinges",
+    "standard": "38:00 · includes setup and rest",
+    "bonus": "None. If you feel off, scale the rounds; do not make them up later."
   },
-  "weekSummary": "Easy movement, one continuous frame-and-recover block, then a short butterfly sweep follow-through.",
+  "weekSummary": "Southpaw angles, solo throw entries, butterfly follow-through, dynamic strength, then boxing and mat rounds.",
   "martialSupplement": null
 }
