@@ -1,261 +1,233 @@
 {
   "schemaVersion": 4,
-  "date": "2026-12-07",
-  "generatedAt": "2026-12-07T06:26:00.512Z",
-  "templateId": "skill-mixed-combat-control-hips",
-  "planId": "F4-2026-12-07-skill-mixed-combat-control-hips",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T06:16:34.316Z",
+  "templateId": "skill-return-to-base",
+  "planId": "F4-2026-12-08-skill-return-to-base",
   "programVersion": "2026-11-25-v4.7",
-  "title": "FIGHTER · CONTROL RANGE, TURN THE CORNER",
-  "featuredMode": "Southpaw range control + wrestling go-behind + half-guard sweep + rack-station strength",
-  "emphasis": "Lead theme: control the space in front of you, turn the corner, then own the hips. Use the lead-leg teep and southpaw straight shots to set range, the snapdown-to–go-behind path to reach the rear angle, and the old-school half-guard sweep to arrive on top with a stable base.",
+  "title": "FIGHTER · RETURN TO BASE",
+  "featuredMode": "Southpaw footwork • wrestling entries • seated guard • kettlebell strength",
+  "emphasis": "Find a balanced stance after every change of direction. Save the hard effort for the closing rounds.",
   "ignition": {
-    "id": "MIX-RANGE-CORNER-PREP",
-    "name": "Moving Range-and-Corner Primer",
+    "id": "PREP-BASE-RETURN",
+    "name": "Find your base",
     "category": "mobility",
     "reps": "TIMED",
-    "timeSeconds": 300,
-    "time": "5:00",
+    "timeSeconds": 270,
+    "time": "4:30",
     "setupSeconds": 0,
     "restSeconds": 0,
     "timerMode": "exercise",
-    "prescription": "Move continuously: 1 min southpaw stance and distance checks, 1 min controlled right lead-leg teep chambers, 1 min jab–cross with outside steps, 1 min collar-tie snapdown and go-behind footwork, then 1 min half-guard hip switches into a stable technical come-up. No rep target.",
-    "home": "Move continuously: 1 min southpaw stance and distance checks, 1 min controlled right lead-leg teep chambers, 1 min jab–cross with outside steps, 1 min collar-tie snapdown and go-behind footwork, then 1 min half-guard hip switches into a stable technical come-up. No rep target.",
-    "away": "Use the same unloaded stance, teep chamber, outside-step, snapdown footwork and hip-switch sequence on open floor.",
-    "cue": "Make space, turn the corner and finish in balance.",
-    "equipment": "Mat or open floor",
+    "home": "90s easy right-lead steps; 60s small wrestling circles; 120s seated hip switches to a tall half-kneel, alternating naturally.",
+    "prescription": "90s easy right-lead steps; 60s small wrestling circles; 120s seated hip switches to a tall half-kneel, alternating naturally.",
+    "away": "Same sequence on a clear padded surface.",
+    "cue": "Pause where you could change direction without taking an extra step.",
     "media": {
       "type": "youtube",
       "videoId": "Tj-nZIIJbh0",
       "sourceUrl": "https://www.youtube.com/shorts/Tj-nZIIJbh0",
       "thumbnailUrl": "https://i.ytimg.com/vi/Tj-nZIIJbh0/hqdefault.jpg",
-      "sourceName": "Hip switch to base only · 19s · The Jiu-Jitsu Therapist"
-    }
+      "sourceName": "Hip switch to combat base · 19s · The Jiu-Jitsu Therapist"
+    },
+    "equipment": "Open floor or mat"
   },
   "deposits": [
     {
       "label": "A",
-      "title": "MIXED SKILL · RANGE, REAR ANGLE, TOP",
+      "title": "SKILL · RESET WITHOUT AN EXTRA STEP",
       "role": "skill",
       "rounds": 1,
-      "effort": "Three uninterrupted technical blocks while fresh. Keep the pace crisp only while stance, posture and base stay clean.",
       "exercises": [
         {
-          "id": "SKILL-SP-TEEP-12-EXIT",
-          "name": "Southpaw Lead Teep → Jab–Cross → Outside Exit",
+          "id": "SKILL-SP-JAB-RESET",
+          "name": "Southpaw jab, step back, reset",
           "category": "martial",
           "reps": "TIMED",
-          "timeSeconds": 180,
-          "time": "3:00",
+          "timeSeconds": 200,
+          "time": "3:20",
           "setupSeconds": 0,
-          "restSeconds": 30,
+          "restSeconds": 25,
           "timerMode": "exercise",
-          "prescription": "From southpaw, use a controlled right lead-leg teep to establish range, set the foot down in stance, fire the right jab–left cross, then step outside and rebuild the same stance. Use shadow or a bag, reset naturally and keep every kick below head height. No strike-count target.",
-          "home": "From southpaw, use a controlled right lead-leg teep to establish range, set the foot down in stance, fire the right jab–left cross, then step outside and rebuild the same stance. Use shadow or a bag, reset naturally and keep every kick below head height. No strike-count target.",
-          "away": "Shadow the same controlled lead teep, jab–cross, outside exit and stance reset on open floor.",
-          "cue": "Set the lead foot before punching; leave on the outside angle.",
-          "equipment": "Heavy bag or open floor",
-          "media": {
-            "type": "youtube",
-            "videoId": "YXKgQOKwblY",
-            "sourceUrl": "https://www.youtube.com/shorts/YXKgQOKwblY",
-            "thumbnailUrl": "https://i.ytimg.com/vi/YXKgQOKwblY/hqdefault.jpg",
-            "sourceName": "Lead teep only; use your right lead · 22s · Ironboy Experience"
-          }
-        },
-        {
-          "id": "SKILL-SOLO-SNAPDOWN-GOBEHIND",
-          "name": "Solo Snapdown → Go-Behind Footwork",
-          "category": "martial",
-          "reps": "TIMED",
-          "timeSeconds": 180,
-          "time": "3:00",
-          "setupSeconds": 10,
-          "restSeconds": 30,
-          "timerMode": "exercise",
-          "prescription": "Use solo wrestling footwork: establish an imaginary collar tie and inside hand, lower the level, snap the posture line toward the mat, circle to the rear angle and recover to stance. Alternate circling directions naturally. Footwork and position only—no impact, external load or throw finish.",
-          "home": "Use solo wrestling footwork: establish an imaginary collar tie and inside hand, lower the level, snap the posture line toward the mat, circle to the rear angle and recover to stance. Alternate circling directions naturally. Footwork and position only—no impact, external load or throw finish.",
-          "away": "Use the same unloaded collar-tie position, level change, rear-angle circle and stance recovery on open floor.",
-          "cue": "Move your feet around the corner before reaching for the hips.",
-          "equipment": "Mat or open floor",
-          "media": {
-            "type": "youtube",
-            "videoId": "XStWRLtB7Nw",
-            "sourceUrl": "https://www.youtube.com/shorts/XStWRLtB7Nw",
-            "thumbnailUrl": "https://i.ytimg.com/vi/XStWRLtB7Nw/hqdefault.jpg",
-            "sourceName": "Go-behind footwork only; practice solo · 10s · Cayden Henschel"
-          }
-        },
-        {
-          "id": "SKILL-HALF-OLDSCHOOL-TOP",
-          "name": "Bottom Half Old-School Sweep → Stable Top Half",
-          "category": "martial",
-          "reps": "TIMED",
-          "timeSeconds": 240,
-          "time": "4:00",
-          "setupSeconds": 10,
-          "restSeconds": 60,
-          "timerMode": "exercise",
-          "prescription": "On a grappling dummy or solo mat path, secure a tight bottom-half connection, reach the far foot or trace its path, turn the knees and hips through the old-school sweep, then follow immediately to top half guard. Settle chest and hips for two calm breaths before resetting and alternating directions. No submission finish or rep target.",
-          "home": "On a grappling dummy or solo mat path, secure a tight bottom-half connection, reach the far foot or trace its path, turn the knees and hips through the old-school sweep, then follow immediately to top half guard. Settle chest and hips for two calm breaths before resetting and alternating directions. No submission finish or rep target.",
-          "away": "Shadow the same half-guard connection, far-foot reach, hip turn and technical come-up on open floor.",
-          "cue": "Stay connected through the turn; the sweep ends only when top position is stable.",
-          "equipment": "Grappling dummy or mat",
-          "media": {
-            "type": "youtube",
-            "videoId": "9MSVJe5keqQ",
-            "sourceUrl": "https://www.youtube.com/shorts/9MSVJe5keqQ",
-            "thumbnailUrl": "https://i.ytimg.com/vi/9MSVJe5keqQ/hqdefault.jpg",
-            "sourceName": "Old-school sweep only; solo mat path · 15s · South Island BJJ"
-          }
-        }
-      ]
-    },
-    {
-      "label": "B",
-      "title": "DYNAMIC STRENGTH · BASE, PULL, CARRY",
-      "role": "strength",
-      "rounds": 2,
-      "effort": "Two hard-quality rounds at familiar loads. Stay submaximal with 2–3 clean reps in reserve; improve density before adding weight.",
-      "exercises": [
-        {
-          "id": "EX-H001",
-          "name": "Belt Squat",
-          "category": "strength",
-          "reps": "5",
-          "timeSeconds": 50,
-          "time": "0:50",
-          "setupSeconds": 20,
-          "restSeconds": 60,
-          "timerMode": "exercise",
-          "prescription": "2 sets of 5 controlled belt squats with a familiar setup and 2–3 clean reps in reserve. The 50-sec window is pacing only, never AMRAP. Keep the whole foot planted, lower under control and stand into a stable combat base.",
-          "home": "2 sets of 5 controlled belt squats with a familiar setup and 2–3 clean reps in reserve. The 50-sec window is pacing only, never AMRAP. Keep the whole foot planted, lower under control and stand into a stable combat base.",
-          "away": "Use 5 controlled bodyweight squats to a comfortable depth with the same reserve.",
-          "cue": "Own the floor through the whole foot; finish tall without rushing.",
-          "equipment": "Belt squat at rack station",
-          "media": {
-            "type": "youtube",
-            "videoId": "9fEloOw3hTo",
-            "sourceUrl": "https://www.youtube.com/shorts/9fEloOw3hTo",
-            "thumbnailUrl": "https://i.ytimg.com/vi/9fEloOw3hTo/hqdefault.jpg",
-            "sourceName": "Belt squat · 19s · Benjamin Inglis"
-          }
-        },
-        {
-          "id": "EX-G009",
-          "name": "Ring Row",
-          "category": "strength",
-          "reps": "6",
-          "timeSeconds": 45,
-          "time": "0:45",
-          "setupSeconds": 15,
-          "restSeconds": 60,
-          "timerMode": "exercise",
-          "prescription": "2 sets of 6 ring rows at a familiar body angle with 2–3 clean reps in reserve. The 45-sec window is pacing only, never AMRAP. Brace first, pull the rings toward the ribs and keep the shoulders away from the ears.",
-          "home": "2 sets of 6 ring rows at a familiar body angle with 2–3 clean reps in reserve. The 45-sec window is pacing only, never AMRAP. Brace first, pull the rings toward the ribs and keep the shoulders away from the ears.",
-          "away": "Use a more upright ring angle or a secure body-row setup with the same reserve.",
-          "cue": "Keep the trunk quiet and pull the elbows toward the hips.",
-          "equipment": "Rings at rack station",
-          "media": {
-            "type": "youtube",
-            "videoId": "hynljEBTnAU",
-            "sourceUrl": "https://www.youtube.com/shorts/hynljEBTnAU",
-            "thumbnailUrl": "https://i.ytimg.com/vi/hynljEBTnAU/hqdefault.jpg",
-            "sourceName": "Ring row · 10s · CrossFit Aero"
-          }
-        },
-        {
-          "id": "EX-G020",
-          "name": "Kettlebell Suitcase Carry",
-          "category": "strength",
-          "reps": "30 SEC/SIDE",
-          "timeSeconds": 60,
-          "time": "1:00",
-          "setupSeconds": 15,
-          "restSeconds": 45,
-          "timerMode": "exercise",
-          "sideMode": "per-side",
-          "sideCount": 2,
-          "sideSeconds": 30,
-          "sideTime": "0:30",
-          "switchSeconds": 10,
-          "prescription": "2 sets of 30 seconds per side with a familiar kettlebell. Walk with quiet steps, ribs stacked and no lean; the carry builds grip and anti-rotation for rear-angle control. Switch once after 30 seconds and leave 2–3 clean reps of posture in reserve.",
-          "home": "2 sets of 30 seconds per side with a familiar kettlebell. Walk with quiet steps, ribs stacked and no lean; the carry builds grip and anti-rotation for rear-angle control. Switch once after 30 seconds and leave 2–3 clean reps of posture in reserve.",
-          "away": "Use an unloaded suitcase march with the same tall posture and slow steps.",
-          "cue": "Stay tall and keep the bell quiet beside the hip.",
-          "equipment": "Kettlebell at rack station",
-          "media": {
-            "type": "youtube",
-            "videoId": "T5XLh0rXbxQ",
-            "sourceUrl": "https://www.youtube.com/shorts/T5XLh0rXbxQ",
-            "thumbnailUrl": "https://i.ytimg.com/vi/T5XLh0rXbxQ/hqdefault.jpg",
-            "sourceName": "Kettlebell suitcase carry · 15s · All Day Fit"
-          }
-        }
-      ]
-    },
-    {
-      "label": "C",
-      "title": "HARD MIXED ROUNDS · MAKE SPACE, TAKE TOP",
-      "role": "conditioning",
-      "rounds": 2,
-      "effort": "Target RPE 7–8/10. Hard controlled rounds, never max effort; keep every reset and stop the round if technique unravels.",
-      "exercises": [
-        {
-          "id": "ROUND-SP-RANGE-EXIT",
-          "name": "Southpaw Range-and-Exit Round",
-          "category": "martial",
-          "reps": "TIMED",
-          "timeSeconds": 90,
-          "time": "1:30",
-          "setupSeconds": 0,
-          "restSeconds": 30,
-          "timerMode": "exercise",
-          "prescription": "Round 1: controlled right lead teep, right jab–left cross and outside exit. Round 2: use the teep selectively, add a right hook after clean crosses and reset immediately to southpaw. Bag or shadow; no strike-count target.",
-          "home": "Round 1: controlled right lead teep, right jab–left cross and outside exit. Round 2: use the teep selectively, add a right hook after clean crosses and reset immediately to southpaw. Bag or shadow; no strike-count target.",
-          "away": "Shadow the same two round focuses on open floor.",
-          "cue": "Control range first; every combination ends in stance.",
-          "equipment": "Heavy bag or open floor",
+          "home": "3:20 continuous shadowboxing. Touch a right jab, step back into stance, then move again. Change the spacing, not the speed.",
+          "prescription": "3:20 continuous shadowboxing. Touch a right jab, step back into stance, then move again. Change the spacing, not the speed.",
+          "away": "Shadow on open floor, right foot forward.",
+          "cue": "Keep the feet on two tracks.",
           "media": {
             "type": "youtube",
             "videoId": "5yjjO3mUbyU",
             "sourceUrl": "https://www.youtube.com/shorts/5yjjO3mUbyU",
             "thumbnailUrl": "https://i.ytimg.com/vi/5yjjO3mUbyU/hqdefault.jpg",
             "sourceName": "Right lead jab only · 9s · southpaww"
-          }
+          },
+          "equipment": "Open floor or mat"
         },
         {
-          "id": "ROUND-CORNER-SWEEP-TOP",
-          "name": "Go-Behind-to–Half-Guard Sweep Mat Round",
+          "id": "SKILL-SOLO-SNAPDOWN-GOBEHIND",
+          "name": "Solo go-behind entry footwork",
           "category": "martial",
           "reps": "TIMED",
-          "timeSeconds": 90,
-          "time": "1:30",
+          "timeSeconds": 145,
+          "time": "2:25",
           "setupSeconds": 0,
-          "restSeconds": 60,
+          "restSeconds": 30,
           "timerMode": "exercise",
-          "prescription": "Round 1: alternate solo snapdown-to–go-behind footwork with bottom-half old-school sweep paths. Round 2: connect rear-angle footwork, half-guard hip turn and an immediate technical come-up to stable top half. Dummy or solo mat path only; no loaded or fatigued throw.",
-          "home": "Round 1: alternate solo snapdown-to–go-behind footwork with bottom-half old-school sweep paths. Round 2: connect rear-angle footwork, half-guard hip turn and an immediate technical come-up to stable top half. Dummy or solo mat path only; no loaded or fatigued throw.",
-          "away": "Shadow the same rear-angle circle, half-guard hip turn and technical come-up sequence on open floor.",
-          "cue": "Turn the corner, stay connected and settle the hips before resetting.",
-          "equipment": "Grappling dummy or mat",
+          "home": "2:25 continuous. On a clear mat, shadow the familiar go-behind entry, circle and regain stance. Alternate directions naturally. No partner, impact, load or throw.",
+          "prescription": "2:25 continuous. On a clear mat, shadow the familiar go-behind entry, circle and regain stance. Alternate directions naturally. No partner, impact, load or throw.",
+          "away": "Use the same unloaded footwork in a small clear space.",
+          "cue": "Finish the circle balanced enough to stop.",
           "media": {
             "type": "youtube",
-            "videoId": "9MSVJe5keqQ",
-            "sourceUrl": "https://www.youtube.com/shorts/9MSVJe5keqQ",
-            "thumbnailUrl": "https://i.ytimg.com/vi/9MSVJe5keqQ/hqdefault.jpg",
-            "sourceName": "Half-guard sweep portion only · 15s · South Island BJJ"
-          }
+            "videoId": "XStWRLtB7Nw",
+            "sourceUrl": "https://www.youtube.com/shorts/XStWRLtB7Nw",
+            "thumbnailUrl": "https://i.ytimg.com/vi/XStWRLtB7Nw/hqdefault.jpg",
+            "sourceName": "Go-behind footwork only; rehearse solo · 10s · Cayden Henschel"
+          },
+          "equipment": "Open floor or mat"
+        },
+        {
+          "id": "SKILL-HIP-SWITCH-BASE",
+          "name": "Seated guard to combat base",
+          "category": "martial",
+          "reps": "TIMED",
+          "timeSeconds": 255,
+          "time": "4:15",
+          "setupSeconds": 0,
+          "restSeconds": 45,
+          "timerMode": "exercise",
+          "home": "4:15 uninterrupted. From seated guard, hip-switch into a stable half-kneeling base, pause for one breath, then return to seated guard. Explore both directions without chasing reps.",
+          "prescription": "4:15 uninterrupted. From seated guard, hip-switch into a stable half-kneeling base, pause for one breath, then return to seated guard. Explore both directions without chasing reps.",
+          "away": "Same slow transition on a padded surface.",
+          "cue": "Can you lift your hands without wobbling?",
+          "media": {
+            "type": "youtube",
+            "videoId": "Tj-nZIIJbh0",
+            "sourceUrl": "https://www.youtube.com/shorts/Tj-nZIIJbh0",
+            "thumbnailUrl": "https://i.ytimg.com/vi/Tj-nZIIJbh0/hqdefault.jpg",
+            "sourceName": "Hip switch to combat base · 19s · The Jiu-Jitsu Therapist"
+          },
+          "equipment": "Open floor or mat"
         }
-      ]
+      ],
+      "effort": "Stay controlled; no rep target."
+    },
+    {
+      "label": "B",
+      "title": "STRENGTH · DRIVE AND POST",
+      "role": "strength",
+      "rounds": 3,
+      "exercises": [
+        {
+          "id": "STR-KB-DEADLIFT",
+          "name": "Two-hand kettlebell deadlift",
+          "category": "strength",
+          "reps": "6",
+          "timeSeconds": 40,
+          "time": "0:40",
+          "setupSeconds": 20,
+          "restSeconds": 60,
+          "timerMode": "exercise",
+          "home": "3 × 6. Stand up smoothly with the bell between your feet; park it on each rep. This trains the hip drive used to rise into base. Keep 2–3 reps in reserve. The 40s is a pacing window; rest when done.",
+          "prescription": "3 × 6. Stand up smoothly with the bell between your feet; park it on each rep. This trains the hip drive used to rise into base. Keep 2–3 reps in reserve. The 40s is a pacing window; rest when done.",
+          "away": "No bell: use 6 unloaded hinges per set.",
+          "cue": "Press the floor away; finish tall, not leaned back.",
+          "media": {
+            "type": "youtube",
+            "videoId": "foy5yzE4_DA",
+            "sourceUrl": "https://www.youtube.com/shorts/foy5yzE4_DA",
+            "thumbnailUrl": "https://i.ytimg.com/vi/foy5yzE4_DA/hqdefault.jpg",
+            "sourceName": "Kettlebell deadlift · 9s · Quoia Active"
+          },
+          "equipment": "Kettlebell"
+        },
+        {
+          "id": "STR-FLOOR-PUSHUP",
+          "name": "Push-up",
+          "category": "strength",
+          "reps": "5",
+          "timeSeconds": 35,
+          "time": "0:35",
+          "setupSeconds": 10,
+          "restSeconds": 55,
+          "timerMode": "exercise",
+          "home": "3 × 5 smooth reps. Keep the trunk steady as the hands press the ground away, as in posting up from the mat. Leave 2–3 reps in reserve. The 35s window is pacing only.",
+          "prescription": "3 × 5 smooth reps. Keep the trunk steady as the hands press the ground away, as in posting up from the mat. Leave 2–3 reps in reserve. The 35s window is pacing only.",
+          "away": "Use a stable incline if needed; same five reps.",
+          "cue": "Move shoulders and hips together.",
+          "media": {
+            "type": "youtube",
+            "videoId": "CQ3f4G_dYug",
+            "sourceUrl": "https://www.youtube.com/shorts/CQ3f4G_dYug",
+            "thumbnailUrl": "https://i.ytimg.com/vi/CQ3f4G_dYug/hqdefault.jpg",
+            "sourceName": "Push-up · 20s · CrossFit 190"
+          },
+          "equipment": "Mat"
+        }
+      ],
+      "effort": "Use familiar resistance. Keep the rest between movements."
+    },
+    {
+      "label": "C",
+      "title": "CONDITIONING · KEEP YOUR BASE",
+      "role": "conditioning",
+      "rounds": 2,
+      "exercises": [
+        {
+          "id": "ROUND-SP-JAB-RESET",
+          "name": "Jab and reset round",
+          "category": "martial",
+          "reps": "TIMED",
+          "timeSeconds": 120,
+          "time": "2:00",
+          "setupSeconds": 0,
+          "restSeconds": 30,
+          "timerMode": "exercise",
+          "home": "2:00 shadowboxing. First round: right jab and step back. Second: occasionally add a left straight before resetting. Build effort with footwork, not harder punches.",
+          "prescription": "2:00 shadowboxing. First round: right jab and step back. Second: occasionally add a left straight before resetting. Build effort with footwork, not harder punches.",
+          "away": "Shadow on open floor.",
+          "cue": "Finish each exchange in the same stance you started with.",
+          "media": {
+            "type": "youtube",
+            "videoId": "5yjjO3mUbyU",
+            "sourceUrl": "https://www.youtube.com/shorts/5yjjO3mUbyU",
+            "thumbnailUrl": "https://i.ytimg.com/vi/5yjjO3mUbyU/hqdefault.jpg",
+            "sourceName": "Right lead jab only · 9s · southpaww"
+          },
+          "equipment": "Open floor or mat"
+        },
+        {
+          "id": "ROUND-SEATED-BASE",
+          "name": "Guard-to-base mat round",
+          "category": "martial",
+          "reps": "TIMED",
+          "timeSeconds": 105,
+          "time": "1:45",
+          "setupSeconds": 0,
+          "restSeconds": 45,
+          "timerMode": "exercise",
+          "home": "1:45 on the mat. Link seated hip switches, half-kneeling base and a controlled return to guard. Alternate directions. Keep the one-breath balance check even as the pace rises.",
+          "prescription": "1:45 on the mat. Link seated hip switches, half-kneeling base and a controlled return to guard. Alternate directions. Keep the one-breath balance check even as the pace rises.",
+          "away": "Same flow on a clear padded surface.",
+          "cue": "If balance goes, slow the next transition.",
+          "media": {
+            "type": "youtube",
+            "videoId": "Tj-nZIIJbh0",
+            "sourceUrl": "https://www.youtube.com/shorts/Tj-nZIIJbh0",
+            "thumbnailUrl": "https://i.ytimg.com/vi/Tj-nZIIJbh0/hqdefault.jpg",
+            "sourceName": "Hip switch to combat base · 19s · The Jiu-Jitsu Therapist"
+          },
+          "equipment": "Open floor or mat"
+        }
+      ],
+      "effort": "Aim for RPE 7–8/10 in the striking rounds; let balance set the pace on the mat."
     }
   ],
-  "totalSeconds": 2290,
+  "totalSeconds": 2170,
   "additionalTitle": "TODAY’S NEXT BLOCKS",
   "levels": {
-    "floor": "10:00 · 2 min mixed movement prep + 2 min southpaw lead-teep and straight-punch flow + 2 min solo snapdown-to–go-behind footwork + 2 min old-school sweep-to-top flow + 2 min belt squats with setup and resets",
-    "standard": "38:10 · includes setup, side switches and rest",
-    "bonus": "None required. Scale the rounds if technique breaks; do not add makeup work."
+    "floor": "10:00 alternative: 2:00 easy stance steps; 5:00 continuous seated guard → combat base, switching directions naturally; 2:00 easy right-jab shadowboxing; 1:00 relaxed walking. No rep targets; transitions included.",
+    "standard": "36:10 · includes setup and all rests",
+    "bonus": "No extra rounds needed."
   },
-  "weekSummary": "Range-and-corner primer → southpaw distance control, wrestling rear-angle footwork and old-school sweep follow-through → belt squat, rings and kettlebell strength → hard mixed striking and mat rounds",
+  "weekSummary": "Return to a stable base on your feet and on the mat.",
   "martialSupplement": null
 }
