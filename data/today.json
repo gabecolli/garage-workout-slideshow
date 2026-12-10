@@ -1,16 +1,16 @@
 {
   "schemaVersion": 4,
-  "date": "2026-12-09",
-  "generatedAt": "2026-12-09T06:44:21.747Z",
-  "templateId": "skill-lateral-base",
-  "planId": "F4-2026-12-09-skill-lateral-base",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T06:50:09.131Z",
+  "templateId": "skill-floor-to-feet",
+  "planId": "F4-2026-12-10-skill-floor-to-feet",
   "programVersion": "2026-11-25-v4.7",
-  "title": "FIGHTER · MOVE SIDEWAYS, KEEP YOUR BASE",
-  "featuredMode": "Southpaw footwork • solo wrestling entries • BJJ guard recovery • strength",
-  "emphasis": "Take a balanced reset one step further: move sideways and still be ready to move again.",
+  "title": "FIGHTER · FLOOR TO FEET",
+  "featuredMode": "Southpaw shadowboxing • wrestling footwork • seated guard • kettlebell strength",
+  "emphasis": "Carry the balanced lateral reset from the feet to the mat: make space, stand, and settle before moving again.",
   "ignition": {
-    "id": "PREP-LATERAL-BASE",
-    "name": "Find your stance width",
+    "id": "PREP-POST-TO-STAND",
+    "name": "Warm up the floor-to-feet transition",
     "category": "mobility",
     "reps": "TIMED",
     "timeSeconds": 270,
@@ -18,53 +18,30 @@
     "timerMode": "exercise",
     "setupSeconds": 0,
     "restSeconds": 0,
-    "home": "90s easy side steps, 90s low wrestling shuffles, then 90s of gentle alternating hip escapes on the mat. Include the move to the floor in the clock.",
-    "prescription": "90s easy side steps, 90s low wrestling shuffles, then 90s of gentle alternating hip escapes on the mat. Include the move to the floor in the clock.",
-    "away": "Use open space and a padded surface; keep all three phases easy.",
-    "cue": "Keep your steps small enough to stop in balance.",
+    "home": "90s relaxed right-lead steps; 90s easy seated weight shifts onto a hand and the opposite foot; 90s slow technical stand-ups and seated resets. Move to the mat within the clock.",
+    "prescription": "90s relaxed right-lead steps; 90s easy seated weight shifts onto a hand and the opposite foot; 90s slow technical stand-ups and seated resets. Move to the mat within the clock.",
+    "away": "Same sequence on a clear padded surface.",
+    "cue": "Before lifting your hips, feel steady pressure through your hand and opposite foot.",
+    "equipment": "Floor and mat",
     "media": {
       "type": "youtube",
-      "videoId": "-I6RRl-ew9c",
-      "sourceUrl": "https://www.youtube.com/shorts/-I6RRl-ew9c",
-      "thumbnailUrl": "https://i.ytimg.com/vi/-I6RRl-ew9c/hqdefault.jpg",
-      "sourceName": "Wrestling shuffle step portion · 36s · Systematic Wrestling"
-    },
-    "equipment": "Floor and mat"
+      "videoId": "Mx4fzdGBon4",
+      "sourceName": "Stand-up portion only · 16s · Training Grounds",
+      "sourceUrl": "https://www.youtube.com/shorts/Mx4fzdGBon4",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Mx4fzdGBon4/hqdefault.jpg"
+    }
   },
   "deposits": [
     {
       "label": "A",
-      "title": "SKILL · MOVE SIDEWAYS",
+      "title": "SKILL · FINISH IN STANCE",
       "role": "skill",
       "rounds": 1,
-      "effort": "One continuous clock per drill. Reset when you need to; no rep target.",
+      "effort": "Stay smooth. Take natural resets inside each clock.",
       "exercises": [
         {
-          "id": "SKILL-SP-LATERAL-JAB",
-          "name": "Southpaw jab and side step",
-          "category": "conditioning",
-          "reps": "TIMED",
-          "timeSeconds": 150,
-          "time": "2:30",
-          "timerMode": "exercise",
-          "setupSeconds": 0,
-          "restSeconds": 15,
-          "home": "2:30 shadowboxing. From right lead, step sideways, let the other foot follow, then show a relaxed right jab. Change direction freely.",
-          "prescription": "2:30 shadowboxing. From right lead, step sideways, let the other foot follow, then show a relaxed right jab. Change direction freely.",
-          "away": "Shadow in a clear lane; no bag needed.",
-          "cue": "Finish with the same space between your feet that you started with.",
-          "media": {
-            "type": "youtube",
-            "videoId": "5yjjO3mUbyU",
-            "sourceUrl": "https://www.youtube.com/shorts/5yjjO3mUbyU",
-            "thumbnailUrl": "https://i.ytimg.com/vi/5yjjO3mUbyU/hqdefault.jpg",
-            "sourceName": "Right jab only · 9s · southpaww"
-          },
-          "equipment": "Open floor"
-        },
-        {
-          "id": "SKILL-WRESTLING-SHUFFLE-ENTRY",
-          "name": "Solo wrestling shuffle entry",
+          "id": "SKILL-SP-RHYTHM-EXIT",
+          "name": "Southpaw shadow: jab and walk out",
           "category": "conditioning",
           "reps": "TIMED",
           "timeSeconds": 150,
@@ -72,132 +49,160 @@
           "timerMode": "exercise",
           "setupSeconds": 0,
           "restSeconds": 20,
-          "home": "2:30 unresisted. Shuffle to a new angle, lower your stance for a familiar entry step, then return to base. Alternate directions naturally. No partner, contact or throw.",
-          "prescription": "2:30 unresisted. Shuffle to a new angle, lower your stance for a familiar entry step, then return to base. Alternate directions naturally. No partner, contact or throw.",
-          "away": "Use a small clear lane; the shuffle needs no marked mat.",
-          "cue": "Move the near foot first; let the trailing foot catch up without crossing.",
+          "home": "2:30 continuous, right foot leading. Mix single and double right jabs with a short exit step. Pause in stance whenever the feet narrow.",
+          "prescription": "2:30 continuous, right foot leading. Mix single and double right jabs with a short exit step. Pause in stance whenever the feet narrow.",
+          "away": "Shadow in place with smaller steps.",
+          "cue": "Finish balanced enough to step again without gathering your feet.",
+          "equipment": "Open floor",
           "media": {
             "type": "youtube",
-            "videoId": "-I6RRl-ew9c",
-            "sourceUrl": "https://www.youtube.com/shorts/-I6RRl-ew9c",
-            "thumbnailUrl": "https://i.ytimg.com/vi/-I6RRl-ew9c/hqdefault.jpg",
-            "sourceName": "Wrestling shuffle step portion · 36s · Systematic Wrestling"
-          },
-          "equipment": "Open floor"
+            "videoId": "1raiSDT8xsY",
+            "sourceName": "Southpaw shadowboxing rhythm only · 12s · ĞRITTÝ",
+            "sourceUrl": "https://www.youtube.com/shorts/1raiSDT8xsY",
+            "thumbnailUrl": "https://i.ytimg.com/vi/1raiSDT8xsY/hqdefault.jpg"
+          }
         },
         {
-          "id": "SKILL-HIP-ESCAPE-REGUARD",
-          "name": "Hip escape to guard reset",
+          "id": "SKILL-SOLO-SNAPDOWN-GOBEHIND",
+          "name": "Solo go-behind entry footwork",
           "category": "conditioning",
           "reps": "TIMED",
-          "timeSeconds": 255,
-          "time": "4:15",
+          "timeSeconds": 150,
+          "time": "2:30",
           "timerMode": "exercise",
           "setupSeconds": 0,
-          "restSeconds": 15,
-          "home": "4:15 uninterrupted on the mat. From your back, turn to one side, slide your hips away, bring your knees back in front, then recenter. Explore both directions without counting.",
-          "prescription": "4:15 uninterrupted on the mat. From your back, turn to one side, slide your hips away, bring your knees back in front, then recenter. Explore both directions without counting.",
-          "away": "Same solo sequence on a padded surface.",
-          "cue": "Make space with your hips before bringing your knees through.",
+          "restSeconds": 20,
+          "home": "2:30. Circle a floor mark from wrestling stance, rehearse the footwork of a familiar go-behind entry, then rise back into stance. Reverse direction naturally. No contact or throw.",
+          "prescription": "2:30. Circle a floor mark from wrestling stance, rehearse the footwork of a familiar go-behind entry, then rise back into stance. Reverse direction naturally. No contact or throw.",
+          "away": "Use an imaginary mark in clear space.",
+          "cue": "Let your feet carry you around the mark rather than reaching across it.",
+          "equipment": "Mat",
           "media": {
             "type": "youtube",
-            "videoId": "0CuqnlQZv30",
-            "sourceUrl": "https://www.youtube.com/shorts/0CuqnlQZv30",
-            "thumbnailUrl": "https://i.ytimg.com/vi/0CuqnlQZv30/hqdefault.jpg",
-            "sourceName": "Hip escape portion · 7s · Disqualified Dads"
-          },
-          "equipment": "Mat"
+            "videoId": "5ljFvctyjmk",
+            "sourceName": "Solo go-behind footwork portion · 52s · Mason Miller, MS",
+            "sourceUrl": "https://www.youtube.com/shorts/5ljFvctyjmk",
+            "thumbnailUrl": "https://i.ytimg.com/vi/5ljFvctyjmk/hqdefault.jpg"
+          }
+        },
+        {
+          "id": "SKILL-TECH-STAND",
+          "name": "Seated guard to technical stand-up",
+          "category": "conditioning",
+          "reps": "TIMED",
+          "timeSeconds": 270,
+          "time": "4:30",
+          "timerMode": "exercise",
+          "setupSeconds": 0,
+          "restSeconds": 25,
+          "home": "4:30 uninterrupted solo practice. From seated guard, post a hand and the opposite foot, lift your hips and draw the free leg underneath. Stand, settle, sit back down with control. Change sides naturally.",
+          "prescription": "4:30 uninterrupted solo practice. From seated guard, post a hand and the opposite foot, lift your hips and draw the free leg underneath. Stand, settle, sit back down with control. Change sides naturally.",
+          "away": "Use a clear padded area; pause at the post if that is the cleanest segment.",
+          "cue": "Make room for the free leg before trying to stand tall.",
+          "equipment": "Mat",
+          "media": {
+            "type": "youtube",
+            "videoId": "Mx4fzdGBon4",
+            "sourceName": "Technical stand-up · 16s · Training Grounds",
+            "sourceUrl": "https://www.youtube.com/shorts/Mx4fzdGBon4",
+            "thumbnailUrl": "https://i.ytimg.com/vi/Mx4fzdGBon4/hqdefault.jpg"
+          }
         }
       ]
     },
     {
       "label": "B",
-      "title": "STRENGTH · PUSH THE FLOOR, HOLD POSTURE",
+      "title": "STRENGTH · RISE AND CARRY",
       "role": "strength",
       "rounds": 3,
-      "effort": "Use familiar resistance, leave 2–3 clean reps in reserve, and keep the rests.",
+      "effort": "Familiar loads. Keep 2–3 good reps in reserve; no load increase.",
       "exercises": [
         {
-          "id": "STR-KB-GOBLET-SQUAT",
-          "name": "Kettlebell goblet squat",
+          "id": "STR-KB-DEADLIFT",
+          "name": "Two-hand kettlebell deadlift",
           "category": "kettlebell",
-          "reps": "6",
-          "timeSeconds": 40,
-          "time": "0:40",
-          "timerMode": "exercise",
-          "setupSeconds": 25,
-          "restSeconds": 60,
-          "home": "3 × 6. Hold the bell close, sit between your hips, then stand briskly without jumping. Train the leg drive for moving out of a low stance. The 40s is pacing only; rest after six.",
-          "prescription": "3 × 6. Hold the bell close, sit between your hips, then stand briskly without jumping. Train the leg drive for moving out of a low stance. The 40s is pacing only; rest after six.",
-          "away": "No bell: 3 × 6 bodyweight squats with the same balanced finish.",
-          "cue": "Keep the whole foot heavy as you stand.",
-          "media": {
-            "type": "youtube",
-            "videoId": "dBnNCOtuGNQ",
-            "sourceUrl": "https://www.youtube.com/shorts/dBnNCOtuGNQ",
-            "thumbnailUrl": "https://i.ytimg.com/vi/dBnNCOtuGNQ/hqdefault.jpg",
-            "sourceName": "Kettlebell goblet squat · 14s · Chandler Marchman"
-          },
-          "equipment": "Kettlebell"
-        },
-        {
-          "id": "EX-G009",
-          "name": "Ring row",
-          "category": "rings-calisthenics",
           "reps": "6",
           "timeSeconds": 35,
           "time": "0:35",
           "timerMode": "exercise",
-          "setupSeconds": 25,
+          "setupSeconds": 20,
           "restSeconds": 55,
-          "home": "3 × 6 strict rows. Keep ribs and hips moving together to train posture while pulling. The 35s is a pacing allowance, not a rep target. Rest when the six are done.",
-          "prescription": "3 × 6 strict rows. Keep ribs and hips moving together to train posture while pulling. The 35s is a pacing allowance, not a rep target. Rest when the six are done.",
-          "away": "Without familiar rings, use 3 × 6 prone W raises on the mat; pause briefly at the top.",
-          "cue": "Bring your ribs toward the rings without letting your hips sag.",
+          "home": "3 × 6. Hinge, stand briskly, then park the bell quietly. This trains the hip drive to finish standing. The 35s window is pacing only; rest after six.",
+          "prescription": "3 × 6. Hinge, stand briskly, then park the bell quietly. This trains the hip drive to finish standing. The 35s window is pacing only; rest after six.",
+          "away": "Do 3 × 6 unloaded hinges, standing tall each time.",
+          "cue": "Push through the floor and finish with ribs over hips.",
+          "equipment": "Kettlebell",
           "media": {
             "type": "youtube",
-            "videoId": "hynljEBTnAU",
-            "sourceUrl": "https://www.youtube.com/shorts/hynljEBTnAU",
-            "thumbnailUrl": "https://i.ytimg.com/vi/hynljEBTnAU/hqdefault.jpg",
-            "sourceName": "Strict ring row · 10s · CrossFit Aero"
+            "videoId": "5AJ4yAS57IQ",
+            "sourceName": "Two-hand kettlebell deadlift · 12s · Shaun Resolute",
+            "sourceUrl": "https://www.youtube.com/shorts/5AJ4yAS57IQ",
+            "thumbnailUrl": "https://i.ytimg.com/vi/5AJ4yAS57IQ/hqdefault.jpg"
+          }
+        },
+        {
+          "id": "EX-G020",
+          "name": "Kettlebell suitcase carry",
+          "category": "kettlebell",
+          "reps": "TIMED",
+          "timeSeconds": 50,
+          "time": "0:50",
+          "timerMode": "exercise",
+          "setupSeconds": 15,
+          "restSeconds": 45,
+          "home": "3 sets of 25s per side. Walk tall to practice staying level as weight shifts between feet. Park the bell for the 10s hand change.",
+          "prescription": "3 sets of 25s per side. Walk tall to practice staying level as weight shifts between feet. Park the bell for the 10s hand change.",
+          "away": "Without a bell, march tall with one arm by your side for 25s per side.",
+          "cue": "Keep your shoulders level as each foot leaves the floor.",
+          "equipment": "Kettlebell",
+          "media": {
+            "type": "youtube",
+            "videoId": "dRbHULlxBLI",
+            "sourceName": "Kettlebell suitcase carry · 18s · Train with Jack",
+            "sourceUrl": "https://www.youtube.com/shorts/dRbHULlxBLI",
+            "thumbnailUrl": "https://i.ytimg.com/vi/dRbHULlxBLI/hqdefault.jpg"
           },
-          "equipment": "Rings"
+          "sideMode": "per-side",
+          "sideCount": 2,
+          "sideSeconds": 25,
+          "sideTime": "0:25",
+          "switchSeconds": 10
         }
       ]
     },
     {
       "label": "C",
-      "title": "ROUNDS · KEEP YOUR BASE",
+      "title": "ROUNDS · RESET ON YOUR FEET",
       "role": "conditioning",
       "rounds": 2,
-      "effort": "Put the harder effort in the shadow rounds (7–8/10); keep the mat work controlled.",
+      "effort": "Build to 7–8/10 in shadow rounds. Keep the mat work controlled.",
       "exercises": [
         {
-          "id": "ROUND-SP-LATERAL-JAB",
-          "name": "Shadow round: jab, cross, move",
+          "id": "ROUND-SP-RHYTHM-EXIT",
+          "name": "Shadow round: change rhythm, step out",
           "category": "conditioning",
           "reps": "TIMED",
-          "timeSeconds": 135,
-          "time": "2:15",
+          "timeSeconds": 150,
+          "time": "2:30",
           "timerMode": "exercise",
           "setupSeconds": 0,
           "restSeconds": 30,
-          "home": "2 × 2:15. Work a right jab or right jab–left cross, take a lateral step, and find your stance again. Vary the rhythm; use the 30s after each round to breathe and move to the mat.",
-          "prescription": "2 × 2:15. Work a right jab or right jab–left cross, take a lateral step, and find your stance again. Vary the rhythm; use the 30s after each round to breathe and move to the mat.",
-          "away": "Shadow only; a small clear lane is enough.",
-          "cue": "If your feet come together, shorten the next step.",
+          "home": "2 × 2:30. Shadowbox from right lead: single jab, double jab or jab–cross, then step clear. Use the 30s rest to breathe and move to the mat.",
+          "prescription": "2 × 2:30. Shadowbox from right lead: single jab, double jab or jab–cross, then step clear. Use the 30s rest to breathe and move to the mat.",
+          "away": "Same round without equipment; shorten the steps if space is tight.",
+          "cue": "Increase the rhythm only while the last step still lands quietly.",
+          "equipment": "Open floor",
           "media": {
             "type": "youtube",
-            "videoId": "5yjjO3mUbyU",
-            "sourceUrl": "https://www.youtube.com/shorts/5yjjO3mUbyU",
-            "thumbnailUrl": "https://i.ytimg.com/vi/5yjjO3mUbyU/hqdefault.jpg",
-            "sourceName": "Right jab only · 9s · southpaww"
-          },
-          "equipment": "Open floor"
+            "videoId": "1raiSDT8xsY",
+            "sourceName": "Southpaw shadowboxing rhythm only · 12s · ĞRITTÝ",
+            "sourceUrl": "https://www.youtube.com/shorts/1raiSDT8xsY",
+            "thumbnailUrl": "https://i.ytimg.com/vi/1raiSDT8xsY/hqdefault.jpg"
+          }
         },
         {
-          "id": "ROUND-HIP-ESCAPE-REGUARD",
-          "name": "Mat round: recover guard",
+          "id": "ROUND-TECH-STAND",
+          "name": "Mat round: seated guard to stance",
           "category": "conditioning",
           "reps": "TIMED",
           "timeSeconds": 105,
@@ -205,29 +210,29 @@
           "timerMode": "exercise",
           "setupSeconds": 0,
           "restSeconds": 45,
-          "home": "2 × 1:45. Link solo hip escapes with a knee return to guard. Alternate directions at your own pace; breathe and reset for 45s after each round.",
-          "prescription": "2 × 1:45. Link solo hip escapes with a knee return to guard. Alternate directions at your own pace; breathe and reset for 45s after each round.",
-          "away": "Same drill on a padded surface; slow down to keep the return smooth.",
-          "cue": "Finish each escape with your knees in front before starting the next.",
+          "home": "2 × 1:45. From seated guard, turn toward a new angle, perform a clean technical stand-up, then lower back down. Work both directions at a sustainable pace. Rest 45s.",
+          "prescription": "2 × 1:45. From seated guard, turn toward a new angle, perform a clean technical stand-up, then lower back down. Work both directions at a sustainable pace. Rest 45s.",
+          "away": "Use a padded surface and the same controlled return.",
+          "cue": "Own a balanced standing position before coming down again.",
+          "equipment": "Mat",
           "media": {
             "type": "youtube",
-            "videoId": "0CuqnlQZv30",
-            "sourceUrl": "https://www.youtube.com/shorts/0CuqnlQZv30",
-            "thumbnailUrl": "https://i.ytimg.com/vi/0CuqnlQZv30/hqdefault.jpg",
-            "sourceName": "Hip escape portion · 7s · Disqualified Dads"
-          },
-          "equipment": "Mat"
+            "videoId": "Mx4fzdGBon4",
+            "sourceName": "Technical stand-up · 16s · Training Grounds",
+            "sourceUrl": "https://www.youtube.com/shorts/Mx4fzdGBon4",
+            "thumbnailUrl": "https://i.ytimg.com/vi/Mx4fzdGBon4/hqdefault.jpg"
+          }
         }
       ]
     }
   ],
-  "totalSeconds": 2125,
-  "additionalTitle": "LATERAL BASE",
+  "totalSeconds": 2185,
+  "additionalTitle": "FLOOR TO FEET",
   "levels": {
-    "floor": "10:00 instead: 2:00 easy side steps; 5:00 continuous solo hip escape to guard; 2:00 easy right-jab shadowboxing with side steps; 1:00 walk. Transitions included.",
-    "standard": "35:25 · includes first setup, pacing windows and all rests",
-    "bonus": "No extra rounds. Notice which direction lets you reset most quietly."
+    "floor": "10:00 instead: 2:00 easy steps and seated weight shifts; 5:00 continuous technical stand-up practice; 2:00 easy southpaw jab-and-exit shadowboxing; 1:00 walk. Resets and transitions included.",
+    "standard": "36:25 · setup, hand changes and rests included",
+    "bonus": "No extra rounds. Notice whether one direction needs a wider post."
   },
-  "weekSummary": "Keep the technical work smooth. Build effort in the rounds, not by adding weight.",
+  "weekSummary": "Rehearse the transition while fresh; keep the hard effort for the rounds.",
   "martialSupplement": null
 }
