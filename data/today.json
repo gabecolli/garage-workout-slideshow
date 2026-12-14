@@ -1,16 +1,16 @@
 {
   "schemaVersion": 4,
-  "date": "2026-12-13",
-  "generatedAt": "2026-12-13T06:27:45.538Z",
-  "templateId": "skill-hook-to-base",
-  "planId": "F4-2026-12-13-skill-hook-to-base",
-  "programVersion": "2026-11-25-v4.7",
-  "title": "FIGHTER · FROM HOOK TO BASE",
-  "featuredMode": "Butterfly-half movement • judo entries • southpaw rhythm • kettlebell and bodyweight strength",
-  "emphasis": "Find the inside foot position, then switch your hips into a base you can hold without an extra step.",
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T06:18:00Z",
+  "templateId": "skill-balanced-exit",
+  "planId": "F4-2026-12-14-skill-balanced-exit",
+  "programVersion": "2026-12-14-v4.8",
+  "title": "FIGHTER · OWN THE EXIT",
+  "featuredMode": "Boxing lead · judo footwork · BJJ · Strength A · farmer carry",
+  "emphasis": "Finish each turn in balance. Carry that same tall, steady posture into the loaded walk.",
   "ignition": {
     "id": "PREP-HOOK-TO-BASE",
-    "name": "Feet and hips: turn, then settle",
+    "name": "Moving prep: feet, hips and base",
     "category": "mobility",
     "reps": "TIMED",
     "timeSeconds": 270,
@@ -18,15 +18,15 @@
     "timerMode": "exercise",
     "setupSeconds": 0,
     "restSeconds": 0,
-    "home": "90s easy right-lead step-and-return, 90s unweighted judo turning steps, then 90s gentle seated hip switches. Move to the mat within the clock.",
-    "prescription": "90s easy right-lead step-and-return, 90s unweighted judo turning steps, then 90s gentle seated hip switches. Move to the mat within the clock.",
-    "away": "Use a clear padded space for the same sequence.",
-    "cue": "Let your feet turn with your hips.",
-    "equipment": "Open floor",
+    "home": "90s easy right-lead steps, 90s relaxed standing turn steps, then 90s gentle seated hip switches. Move through a comfortable range.",
+    "prescription": "90s easy right-lead steps, 90s relaxed standing turn steps, then 90s gentle seated hip switches. Move through a comfortable range.",
+    "away": "Same sequence on clear floor and mat.",
+    "cue": "Let your heels turn with your hips.",
+    "equipment": "Clear floor + mat",
     "media": {
       "type": "youtube",
       "videoId": "YaOa8P8LO2Q",
-      "sourceName": "Turning step only · 30s · judonokaizen",
+      "sourceName": "Standing turn only · Judo turning footwork · 30s · judonokaizen",
       "sourceUrl": "https://www.youtube.com/shorts/YaOa8P8LO2Q",
       "thumbnailUrl": "https://i.ytimg.com/vi/YaOa8P8LO2Q/hqdefault.jpg"
     }
@@ -34,32 +34,69 @@
   "deposits": [
     {
       "label": "A",
-      "title": "SKILL · HOOK TO STABLE BASE",
-      "role": "skill",
-      "rounds": 1,
-      "effort": "Unhurried practice. Pause to check balance whenever needed.",
+      "title": "POWER · TURN AND RESET",
+      "role": "power",
+      "rounds": 2,
+      "effort": "Fast release, full reset. Quality over speed.",
       "exercises": [
         {
-          "id": "SKILL-HOOK-TO-BASE",
-          "name": "Hook reset to combat base",
+          "id": "PWR-MB-ROT-SCOOP",
+          "name": "Rotational medicine-ball scoop toss",
+          "category": "power",
+          "reps": "2 sets × 3/side",
+          "timeSeconds": 40,
+          "time": "0:40",
+          "timerMode": "exercise",
+          "setupSeconds": 25,
+          "restSeconds": 65,
+          "home": "Three crisp throws to a rated wall on each side. Reset between throws; 20s/side is pacing, not a rep target. Switch once (10s); recover 65s after both sides.",
+          "prescription": "Three crisp throws to a rated wall on each side. Reset between throws; 20s/side is pacing, not a rep target. Switch once (10s); recover 65s after both sides.",
+          "away": "No suitable ball, wall or clear lane? Use three unloaded scoop turns per side; reset in balance.",
+          "cue": "Release away from people. Use a light ball you can control.",
+          "equipment": "Throw-rated wall + medicine ball",
+          "media": {
+            "type": "youtube",
+            "videoId": "HLwSkCBM_xY",
+            "sourceName": "Rotational scoop toss · 14s · CresseyPerf",
+            "sourceUrl": "https://www.youtube.com/shorts/HLwSkCBM_xY",
+            "thumbnailUrl": "https://i.ytimg.com/vi/HLwSkCBM_xY/hqdefault.jpg"
+          },
+          "sideMode": "per-side",
+          "sideCount": 2,
+          "sideSeconds": 20,
+          "sideTime": "0:20",
+          "switchSeconds": 10
+        }
+      ]
+    },
+    {
+      "label": "B",
+      "title": "SKILL · OWN THE EXIT",
+      "role": "skill",
+      "rounds": 1,
+      "effort": "Keep both sport blocks continuous; no rep targets.",
+      "exercises": [
+        {
+          "id": "SKILL-SP-CROSS-RESET",
+          "name": "Southpaw one-two: step out in stance",
           "category": "conditioning",
           "reps": "TIMED",
-          "timeSeconds": 270,
-          "time": "4:30",
+          "timeSeconds": 240,
+          "time": "4:00",
           "timerMode": "exercise",
           "setupSeconds": 0,
           "restSeconds": 20,
-          "home": "4:30 continuous solo mat practice. Trace a familiar butterfly-half hook, unwind to seated guard, then hip-switch to a tall half-kneel. Settle for one breath before sitting back. Explore both directions without counting.",
-          "prescription": "4:30 continuous solo mat practice. Trace a familiar butterfly-half hook, unwind to seated guard, then hip-switch to a tall half-kneel. Settle for one breath before sitting back. Explore both directions without counting.",
-          "away": "Same solo flow on a padded surface.",
-          "cue": "Bring your hips over the supporting knee before lifting your chest.",
-          "equipment": "Mat",
+          "home": "4:00 continuous right-lead shadowboxing or light bag. Right jab, left cross, then step out and find stance width. Vary your rhythm; build toward 7/10 only while the exit stays quiet.",
+          "prescription": "4:00 continuous right-lead shadowboxing or light bag. Right jab, left cross, then step out and find stance width. Vary your rhythm; build toward 7/10 only while the exit stays quiet.",
+          "away": "Shadow the same pattern without contact.",
+          "cue": "Finish balanced enough to pause without another step.",
+          "equipment": "Open floor or bag",
           "media": {
             "type": "youtube",
-            "videoId": "Tj-nZIIJbh0",
-            "sourceName": "Hip switch to combat base only · 19s · The Jiu-Jitsu Therapist",
-            "sourceUrl": "https://www.youtube.com/shorts/Tj-nZIIJbh0",
-            "thumbnailUrl": "https://i.ytimg.com/vi/Tj-nZIIJbh0/hqdefault.jpg"
+            "videoId": "JJC79nMRft8",
+            "sourceName": "Southpaw shadowboxing rhythm only · 14s · Box For Sobriety",
+            "sourceUrl": "https://www.youtube.com/shorts/JJC79nMRft8",
+            "thumbnailUrl": "https://i.ytimg.com/vi/JJC79nMRft8/hqdefault.jpg"
           }
         },
         {
@@ -67,16 +104,16 @@
           "name": "Solo judo turn entry",
           "category": "conditioning",
           "reps": "TIMED",
-          "timeSeconds": 135,
-          "time": "2:15",
+          "timeSeconds": 120,
+          "time": "2:00",
           "timerMode": "exercise",
           "setupSeconds": 0,
           "restSeconds": 15,
-          "home": "2:15 solo turn entries around a floor mark. Step in, turn, pause in balance and walk out. Alternate directions freely. No resistance, contact or throw.",
-          "prescription": "2:15 solo turn entries around a floor mark. Step in, turn, pause in balance and walk out. Alternate directions freely. No resistance, contact or throw.",
-          "away": "Use an imaginary line on clear flooring.",
-          "cue": "Finish the turn without needing a correction step.",
-          "equipment": "Clear mat",
+          "home": "2:00 continuous solo entries around a mark: step in, turn, settle, then step out. Switch directions naturally. No partner, load, impact or throw.",
+          "prescription": "2:00 continuous solo entries around a mark: step in, turn, settle, then step out. Switch directions naturally. No partner, load, impact or throw.",
+          "away": "Use an imaginary line.",
+          "cue": "Keep knees and toes turning together.",
+          "equipment": "Clear floor",
           "media": {
             "type": "youtube",
             "videoId": "YaOa8P8LO2Q",
@@ -86,157 +123,19 @@
           }
         },
         {
-          "id": "SKILL-SP-CROSS-RESET",
-          "name": "Southpaw one-two and reset",
+          "id": "SKILL-HOOK-TO-BASE",
+          "name": "Seated guard: hip switch to base",
           "category": "conditioning",
           "reps": "TIMED",
-          "timeSeconds": 150,
-          "time": "2:30",
-          "timerMode": "exercise",
-          "setupSeconds": 0,
-          "restSeconds": 20,
-          "home": "2:30 continuous shadowboxing. From right lead, show the right jab or jab–left cross, step out, and settle before going again. No punch target.",
-          "prescription": "2:30 continuous shadowboxing. From right lead, show the right jab or jab–left cross, step out, and settle before going again. No punch target.",
-          "away": "Same right-lead pattern, using shorter steps in tight space.",
-          "cue": "After the left hand returns, could you step either way?",
-          "equipment": "Open floor",
-          "media": {
-            "type": "youtube",
-            "videoId": "JJC79nMRft8",
-            "sourceName": "Southpaw shadowboxing rhythm only · 14s · Box For Sobriety",
-            "sourceUrl": "https://www.youtube.com/shorts/JJC79nMRft8",
-            "thumbnailUrl": "https://i.ytimg.com/vi/JJC79nMRft8/hqdefault.jpg"
-          }
-        }
-      ]
-    },
-    {
-      "label": "B",
-      "title": "STRENGTH · SQUAT, PRESS, CARRY",
-      "role": "strength",
-      "rounds": 3,
-      "effort": "Familiar resistance. Leave 2–3 clean reps in reserve; use the rests.",
-      "exercises": [
-        {
-          "id": "STR-KB-GOBLET-SQUAT",
-          "name": "Kettlebell goblet squat",
-          "category": "kettlebell",
-          "reps": "6",
-          "timeSeconds": 35,
-          "time": "0:35",
-          "timerMode": "exercise",
-          "setupSeconds": 20,
-          "restSeconds": 55,
-          "home": "3 × 6 goblet squats. Lower with control, then stand briskly to practice driving up from a low base. The 35s is pacing only; rest after six.",
-          "prescription": "3 × 6 goblet squats. Lower with control, then stand briskly to practice driving up from a low base. The 35s is pacing only; rest after six.",
-          "away": "3 × 6 bodyweight squats. Same controlled descent and brisk rise.",
-          "cue": "Keep the whole foot planted as you stand.",
-          "equipment": "Kettlebell",
-          "media": {
-            "type": "youtube",
-            "videoId": "dBnNCOtuGNQ",
-            "sourceName": "Kettlebell goblet squat · 14s · Chandler Marchman",
-            "sourceUrl": "https://www.youtube.com/shorts/dBnNCOtuGNQ",
-            "thumbnailUrl": "https://i.ytimg.com/vi/dBnNCOtuGNQ/hqdefault.jpg"
-          }
-        },
-        {
-          "id": "STR-FLOOR-PUSHUP",
-          "name": "Push-up",
-          "category": "strength",
-          "reps": "5",
-          "timeSeconds": 35,
-          "time": "0:35",
-          "timerMode": "exercise",
-          "setupSeconds": 10,
-          "restSeconds": 45,
-          "home": "3 × 5 smooth push-ups. Press the floor away with your body moving as one piece; this supports the steady post used in mat transitions. The 35s is a pacing window, not AMRAP.",
-          "prescription": "3 × 5 smooth push-ups. Press the floor away with your body moving as one piece; this supports the steady post used in mat transitions. The 35s is a pacing window, not AMRAP.",
-          "away": "Use a stable incline if needed; still 3 × 5.",
-          "cue": "Let your chest and hips rise together.",
-          "equipment": "Floor",
-          "media": {
-            "type": "youtube",
-            "videoId": "CQ3f4G_dYug",
-            "sourceUrl": "https://www.youtube.com/shorts/CQ3f4G_dYug",
-            "thumbnailUrl": "https://i.ytimg.com/vi/CQ3f4G_dYug/hqdefault.jpg",
-            "sourceName": "Push-up · 20s · CrossFit 190"
-          }
-        },
-        {
-          "id": "EX-G020",
-          "name": "Kettlebell suitcase carry",
-          "category": "kettlebell",
-          "reps": "TIMED",
-          "timeSeconds": 50,
-          "time": "0:50",
-          "timerMode": "exercise",
-          "setupSeconds": 15,
-          "restSeconds": 45,
-          "home": "3 sets of 25s per side. Walk tall to practice staying level as weight shifts between feet. Park the bell for the 10s hand change.",
-          "prescription": "3 sets of 25s per side. Walk tall to practice staying level as weight shifts between feet. Park the bell for the 10s hand change.",
-          "away": "Without a bell, march tall with one arm by your side for 25s per side.",
-          "cue": "Keep your shoulders level as each foot leaves the floor.",
-          "equipment": "Kettlebell",
-          "media": {
-            "type": "youtube",
-            "videoId": "dRbHULlxBLI",
-            "sourceName": "Kettlebell suitcase carry · 18s · Train with Jack",
-            "sourceUrl": "https://www.youtube.com/shorts/dRbHULlxBLI",
-            "thumbnailUrl": "https://i.ytimg.com/vi/dRbHULlxBLI/hqdefault.jpg"
-          },
-          "sideMode": "per-side",
-          "sideCount": 2,
-          "sideSeconds": 25,
-          "sideTime": "0:25",
-          "switchSeconds": 10
-        }
-      ]
-    },
-    {
-      "label": "C",
-      "title": "ROUNDS · FIND YOUR BASE AGAIN",
-      "role": "conditioning",
-      "rounds": 2,
-      "effort": "Shadowbox at 7–8/10. Keep mat transitions smooth and controlled.",
-      "exercises": [
-        {
-          "id": "ROUND-SP-CROSS-RESET",
-          "name": "Shadow round: one-two, step out",
-          "category": "conditioning",
-          "reps": "TIMED",
-          "timeSeconds": 135,
-          "time": "2:15",
+          "timeSeconds": 240,
+          "time": "4:00",
           "timerMode": "exercise",
           "setupSeconds": 0,
           "restSeconds": 30,
-          "home": "2 × 2:15. Shadowbox from right lead, varying the jab and one-two. Take a small exit after each burst. Work at 7–8/10 while you can still stop in balance. Rest 30s.",
-          "prescription": "2 × 2:15. Shadowbox from right lead, varying the jab and one-two. Take a small exit after each burst. Work at 7–8/10 while you can still stop in balance. Rest 30s.",
-          "away": "No bag needed. Shorten the exit in a small space.",
-          "cue": "Get your feet back under you before the next jab.",
-          "equipment": "Open floor",
-          "media": {
-            "type": "youtube",
-            "videoId": "JJC79nMRft8",
-            "sourceName": "Southpaw shadowboxing rhythm only · 14s · Box For Sobriety",
-            "sourceUrl": "https://www.youtube.com/shorts/JJC79nMRft8",
-            "thumbnailUrl": "https://i.ytimg.com/vi/JJC79nMRft8/hqdefault.jpg"
-          }
-        },
-        {
-          "id": "ROUND-HOOK-TO-BASE",
-          "name": "Hook reset to base round",
-          "category": "conditioning",
-          "reps": "TIMED",
-          "timeSeconds": 105,
-          "time": "1:45",
-          "timerMode": "exercise",
-          "setupSeconds": 0,
-          "restSeconds": 45,
-          "home": "2 × 1:45. Trace the inside hook, return to seated guard, then switch to half-kneeling base. Alternate sides without racing; use the 45s rest to breathe.",
-          "prescription": "2 × 1:45. Trace the inside hook, return to seated guard, then switch to half-kneeling base. Alternate sides without racing; use the 45s rest to breathe.",
-          "away": "Same sequence on a padded surface; slow down if the landing gets noisy.",
-          "cue": "Land softly enough to pause without posting a hand.",
+          "home": "4:00 uninterrupted solo mat work. From seated butterfly guard, switch your hips to a half-kneeling base. Pause over the supporting knee and return to guard. Alternate naturally.",
+          "prescription": "4:00 uninterrupted solo mat work. From seated butterfly guard, switch your hips to a half-kneeling base. Pause over the supporting knee and return to guard. Alternate naturally.",
+          "away": "Same sequence on a padded surface.",
+          "cue": "Come tall before returning to the mat.",
           "equipment": "Mat",
           "media": {
             "type": "youtube",
@@ -247,15 +146,127 @@
           }
         }
       ]
+    },
+    {
+      "label": "C",
+      "title": "STRENGTH A · SQUAT / PULL / PRESS",
+      "role": "strength",
+      "rounds": 2,
+      "effort": "Two rounds, five reps per lift. Keep setup and resistance repeatable.",
+      "exercises": [
+        {
+          "id": "EX-H001",
+          "name": "Belt squat",
+          "category": "strength",
+          "reps": "2 sets × 5 reps",
+          "timeSeconds": 35,
+          "time": "0:35",
+          "timerMode": "exercise",
+          "setupSeconds": 25,
+          "restSeconds": 70,
+          "home": "Use a familiar belt position, stance and comfortable depth. Five clean reps; the 35s clock is a pacing allowance. Stop with 2–3 reps in reserve, then rest 70s.",
+          "prescription": "Use a familiar belt position, stance and comfortable depth. Five clean reps; the 35s clock is a pacing allowance. Stop with 2–3 reps in reserve, then rest 70s.",
+          "away": "If no belt squat, use a familiar barbell squat only with a safe rack; treat as a different setup.",
+          "cue": "Keep pressure across the whole foot.",
+          "equipment": "Belt squat",
+          "media": {
+            "type": "youtube",
+            "videoId": "9fEloOw3hTo",
+            "sourceName": "Belt squat · 19s · Benjamin Inglis",
+            "sourceUrl": "https://www.youtube.com/shorts/9fEloOw3hTo",
+            "thumbnailUrl": "https://i.ytimg.com/vi/9fEloOw3hTo/hqdefault.jpg"
+          }
+        },
+        {
+          "id": "EX-G001",
+          "name": "Strict pull-up progression",
+          "category": "strength",
+          "reps": "2 sets × 5 reps",
+          "timeSeconds": 35,
+          "time": "0:35",
+          "timerMode": "exercise",
+          "setupSeconds": 15,
+          "restSeconds": 70,
+          "home": "Use a repeatable grip; add just enough familiar assistance for five smooth reps if needed. Five clean reps; the 35s clock is a pacing allowance. Stop with 2–3 reps in reserve, then rest 70s.",
+          "prescription": "Use a repeatable grip; add just enough familiar assistance for five smooth reps if needed. Five clean reps; the 35s clock is a pacing allowance. Stop with 2–3 reps in reserve, then rest 70s.",
+          "away": "Use a stable pull-up station with the same setup; omit if unavailable.",
+          "cue": "Start still. No kicking or reaching with the chin.",
+          "equipment": "Pull-up bar",
+          "media": {
+            "type": "youtube",
+            "videoId": "sVTUQW9i_lI",
+            "sourceName": "Strict path only · 11s · Chris Stroud",
+            "sourceUrl": "https://www.youtube.com/shorts/sVTUQW9i_lI",
+            "thumbnailUrl": "https://i.ytimg.com/vi/sVTUQW9i_lI/hqdefault.jpg"
+          }
+        },
+        {
+          "id": "STR-DB-NEUTRAL-BENCH",
+          "name": "Neutral-grip dumbbell bench press",
+          "category": "strength",
+          "reps": "2 sets × 5 reps",
+          "timeSeconds": 35,
+          "time": "0:35",
+          "timerMode": "exercise",
+          "setupSeconds": 25,
+          "restSeconds": 70,
+          "home": "Keep the bench flat, palms facing and feet planted. Five clean reps; the 35s clock is a pacing allowance. Stop with 2–3 reps in reserve, then rest 70s.",
+          "prescription": "Keep the bench flat, palms facing and feet planted. Five clean reps; the 35s clock is a pacing allowance. Stop with 2–3 reps in reserve, then rest 70s.",
+          "away": "Use the same flat bench and neutral grip; omit if unavailable.",
+          "cue": "Keep wrists above elbows and lower with control.",
+          "equipment": "Flat bench + dumbbells",
+          "media": {
+            "type": "youtube",
+            "videoId": "ZjsLh8NIORQ",
+            "sourceName": "Flat neutral-grip DB press · 10s · Coach Ata Souqi",
+            "sourceUrl": "https://www.youtube.com/shorts/ZjsLh8NIORQ",
+            "thumbnailUrl": "https://i.ytimg.com/vi/ZjsLh8NIORQ/hqdefault.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "label": "D",
+      "title": "CONDITIONING · MEASURED CARRY",
+      "role": "conditioning",
+      "rounds": 3,
+      "effort": "Up to 7–8/10 while posture stays tall. The final minute is unloaded recovery.",
+      "exercises": [
+        {
+          "id": "CARRY-DUAL-KB-FARMER",
+          "name": "Two-handed farmer carry",
+          "category": "conditioning",
+          "reps": "TIMED",
+          "timeSeconds": 60,
+          "time": "1:00",
+          "timerMode": "exercise",
+          "setupSeconds": 20,
+          "restSeconds": 60,
+          "home": "Walk 60s with a comfortable bell in each hand, then park both and recover 60s. Repeat for three walks. Record actual distance, time and load per hand; build distance before weight.",
+          "prescription": "Walk 60s with a comfortable bell in each hand, then park both and recover 60s. Repeat for three walks. Record actual distance, time and load per hand; build distance before weight.",
+          "away": "Use two matched dumbbells on a clear measured route.",
+          "cue": "Stay tall around turns. Set the bells down before grip or posture fails.",
+          "equipment": "Two kettlebells + clear route",
+          "media": {
+            "type": "youtube",
+            "videoId": "TksKBqPxWvQ",
+            "sourceName": "Dual kettlebell farmer carry · 9s · FORTIS",
+            "sourceUrl": "https://www.youtube.com/shorts/TksKBqPxWvQ",
+            "thumbnailUrl": "https://i.ytimg.com/vi/TksKBqPxWvQ/hqdefault.jpg"
+          }
+        }
+      ]
     }
   ],
-  "totalSeconds": 2380,
-  "additionalTitle": "HOOK TO BASE",
+  "totalSeconds": 2265,
+  "additionalTitle": "STRENGTH A AND CARRY",
   "levels": {
-    "floor": "10:00 instead: 2:00 easy steps and seated hip shifts; 5:00 continuous hook reset to half-kneeling base; 2:00 easy right-lead shadowboxing; 1:00 walk. Transitions included.",
-    "standard": "39:40 · setup, hand changes and rests included",
-    "bonus": "On the last mat round, compare how quietly each knee settles. No extra rounds."
+    "floor": "10:00 instead: 1:45 easy right-lead steps + 0:15 reset; 4:00 uninterrupted southpaw one-two exits; 0:15 to mat + 3:45 uninterrupted seated guard to base. No extra sets.",
+    "standard": "37:45 · includes setup, the power-side switch, all rests and unloaded recovery.",
+    "bonus": "On each carry, note your turnaround mark. No extra round."
   },
-  "weekSummary": "Use a quiet pause to check balance on the mat and after each boxing exit.",
-  "martialSupplement": null
+  "weekSummary": "December 13 prescribed a hook-to-base reset. Today the same pause checks your balance after a southpaw exit. Keep clean control before adding pace.",
+  "martialSupplement": null,
+  "strengthSlot": "A",
+  "conditioningSlot": "long-farmer-carry"
 }
