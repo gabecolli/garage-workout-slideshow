@@ -1,13 +1,13 @@
 {
   "schemaVersion": 4,
-  "date": "2026-12-14",
-  "generatedAt": "2026-12-14T06:18:00Z",
-  "templateId": "skill-balanced-exit",
-  "planId": "F4-2026-12-14-skill-balanced-exit",
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T06:22:00Z",
+  "templateId": "skill-seated-base",
+  "planId": "F4-2026-12-15-skill-seated-base",
   "programVersion": "2026-12-14-v4.8",
-  "title": "FIGHTER · OWN THE EXIT",
-  "featuredMode": "Boxing lead · judo footwork · BJJ · Strength A · farmer carry",
-  "emphasis": "Finish each turn in balance. Carry that same tall, steady posture into the loaded walk.",
+  "title": "FIGHTER · FIND YOUR BASE",
+  "featuredMode": "BJJ lead · southpaw boxing · Strength A · aerobic walk",
+  "emphasis": "Can you pause halfway up without using an extra step? Find that balance on the mat, then after your boxing exit.",
   "ignition": {
     "id": "PREP-HOOK-TO-BASE",
     "name": "Moving prep: feet, hips and base",
@@ -71,32 +71,32 @@
     },
     {
       "label": "B",
-      "title": "SKILL · OWN THE EXIT",
+      "title": "SKILL · GUARD TO BASE",
       "role": "skill",
       "rounds": 1,
       "effort": "Keep both sport blocks continuous; no rep targets.",
       "exercises": [
         {
-          "id": "SKILL-SP-CROSS-RESET",
-          "name": "Southpaw one-two: step out in stance",
+          "id": "SKILL-HOOK-TO-BASE",
+          "name": "Seated guard: hip switch to base",
           "category": "conditioning",
           "reps": "TIMED",
-          "timeSeconds": 240,
-          "time": "4:00",
+          "timeSeconds": 300,
+          "time": "5:00",
           "timerMode": "exercise",
           "setupSeconds": 0,
-          "restSeconds": 20,
-          "home": "4:00 continuous right-lead shadowboxing or light bag. Right jab, left cross, then step out and find stance width. Vary your rhythm; build toward 7/10 only while the exit stays quiet.",
-          "prescription": "4:00 continuous right-lead shadowboxing or light bag. Right jab, left cross, then step out and find stance width. Vary your rhythm; build toward 7/10 only while the exit stays quiet.",
-          "away": "Shadow the same pattern without contact.",
-          "cue": "Finish balanced enough to pause without another step.",
-          "equipment": "Open floor or bag",
+          "restSeconds": 25,
+          "home": "5:00 uninterrupted on the mat. From seated butterfly guard, hip-switch to half-kneeling, settle for a breath, then retrace the movement to guard. Change directions naturally. No rep target.",
+          "prescription": "5:00 uninterrupted on the mat. From seated butterfly guard, hip-switch to half-kneeling, settle for a breath, then retrace the movement to guard. Change directions naturally. No rep target.",
+          "away": "Same sequence on a padded surface.",
+          "cue": "Come tall before returning to the mat.",
+          "equipment": "Mat",
           "media": {
             "type": "youtube",
-            "videoId": "JJC79nMRft8",
-            "sourceName": "Southpaw shadowboxing rhythm only · 14s · Box For Sobriety",
-            "sourceUrl": "https://www.youtube.com/shorts/JJC79nMRft8",
-            "thumbnailUrl": "https://i.ytimg.com/vi/JJC79nMRft8/hqdefault.jpg"
+            "videoId": "Tj-nZIIJbh0",
+            "sourceName": "Hip switch to combat base only · 19s · The Jiu-Jitsu Therapist",
+            "sourceUrl": "https://www.youtube.com/shorts/Tj-nZIIJbh0",
+            "thumbnailUrl": "https://i.ytimg.com/vi/Tj-nZIIJbh0/hqdefault.jpg"
           }
         },
         {
@@ -104,13 +104,13 @@
           "name": "Solo judo turn entry",
           "category": "conditioning",
           "reps": "TIMED",
-          "timeSeconds": 120,
-          "time": "2:00",
+          "timeSeconds": 90,
+          "time": "1:30",
           "timerMode": "exercise",
           "setupSeconds": 0,
           "restSeconds": 15,
-          "home": "2:00 continuous solo entries around a mark: step in, turn, settle, then step out. Switch directions naturally. No partner, load, impact or throw.",
-          "prescription": "2:00 continuous solo entries around a mark: step in, turn, settle, then step out. Switch directions naturally. No partner, load, impact or throw.",
+          "home": "1:30 continuous solo entries around a mark: step in, turn, settle, then step out. Switch directions naturally. No partner, load, impact or throw.",
+          "prescription": "1:30 continuous solo entries around a mark: step in, turn, settle, then step out. Switch directions naturally. No partner, load, impact or throw.",
           "away": "Use an imaginary line.",
           "cue": "Keep knees and toes turning together.",
           "equipment": "Clear floor",
@@ -123,8 +123,8 @@
           }
         },
         {
-          "id": "SKILL-HOOK-TO-BASE",
-          "name": "Seated guard: hip switch to base",
+          "id": "SKILL-SP-CROSS-RESET",
+          "name": "Southpaw one-two: step out in stance",
           "category": "conditioning",
           "reps": "TIMED",
           "timeSeconds": 240,
@@ -132,17 +132,17 @@
           "timerMode": "exercise",
           "setupSeconds": 0,
           "restSeconds": 30,
-          "home": "4:00 uninterrupted solo mat work. From seated butterfly guard, switch your hips to a half-kneeling base. Pause over the supporting knee and return to guard. Alternate naturally.",
-          "prescription": "4:00 uninterrupted solo mat work. From seated butterfly guard, switch your hips to a half-kneeling base. Pause over the supporting knee and return to guard. Alternate naturally.",
-          "away": "Same sequence on a padded surface.",
-          "cue": "Come tall before returning to the mat.",
-          "equipment": "Mat",
+          "home": "4:00 continuous right-lead shadowboxing or light bag. Right jab, left cross, then step out and find stance width. Vary your rhythm; build toward 7/10 only while the exit stays quiet.",
+          "prescription": "4:00 continuous right-lead shadowboxing or light bag. Right jab, left cross, then step out and find stance width. Vary your rhythm; build toward 7/10 only while the exit stays quiet.",
+          "away": "Shadow the same pattern without contact.",
+          "cue": "Finish balanced enough to pause without another step.",
+          "equipment": "Open floor or bag",
           "media": {
             "type": "youtube",
-            "videoId": "Tj-nZIIJbh0",
-            "sourceName": "Hip switch to combat base only · 19s · The Jiu-Jitsu Therapist",
-            "sourceUrl": "https://www.youtube.com/shorts/Tj-nZIIJbh0",
-            "thumbnailUrl": "https://i.ytimg.com/vi/Tj-nZIIJbh0/hqdefault.jpg"
+            "videoId": "JJC79nMRft8",
+            "sourceName": "Southpaw shadowboxing rhythm only · 14s · Box For Sobriety",
+            "sourceUrl": "https://www.youtube.com/shorts/JJC79nMRft8",
+            "thumbnailUrl": "https://i.ytimg.com/vi/JJC79nMRft8/hqdefault.jpg"
           }
         }
       ]
@@ -227,46 +227,46 @@
     },
     {
       "label": "D",
-      "title": "CONDITIONING · MEASURED CARRY",
+      "title": "AEROBIC · CONVERSATIONAL WALK",
       "role": "conditioning",
-      "rounds": 3,
-      "effort": "Up to 7–8/10 while posture stays tall. The final minute is unloaded recovery.",
+      "rounds": 1,
+      "effort": "Steady, easy effort. Keep enough breath to speak in full sentences.",
       "exercises": [
         {
-          "id": "CARRY-DUAL-KB-FARMER",
-          "name": "Two-handed farmer carry",
+          "id": "COND-CONVERSATIONAL-WALK",
+          "name": "Conversational walk",
           "category": "conditioning",
           "reps": "TIMED",
-          "timeSeconds": 60,
-          "time": "1:00",
+          "timeSeconds": 1200,
+          "time": "20:00",
           "timerMode": "exercise",
-          "setupSeconds": 20,
-          "restSeconds": 60,
-          "home": "Walk 60s with a comfortable bell in each hand, then park both and recover 60s. Repeat for three walks. Record actual distance, time and load per hand; build distance before weight.",
-          "prescription": "Walk 60s with a comfortable bell in each hand, then park both and recover 60s. Repeat for three walks. Record actual distance, time and load per hand; build distance before weight.",
-          "away": "Use two matched dumbbells on a clear measured route.",
-          "cue": "Stay tall around turns. Set the bells down before grip or posture fails.",
-          "equipment": "Two kettlebells + clear route",
+          "setupSeconds": 30,
+          "restSeconds": 0,
+          "home": "Walk for 20:00 on a flat route or treadmill. Start gradually and keep a pace that lets you speak a full sentence without a breath break.",
+          "away": "Walk a clear level route outdoors. Slow down on inclines to keep the same effort.",
+          "cue": "Let the arms swing naturally and keep steps comfortable. No pace target.",
+          "equipment": "Flat walking route or treadmill",
           "media": {
             "type": "youtube",
-            "videoId": "TksKBqPxWvQ",
-            "sourceName": "Dual kettlebell farmer carry · 9s · FORTIS",
-            "sourceUrl": "https://www.youtube.com/shorts/TksKBqPxWvQ",
-            "thumbnailUrl": "https://i.ytimg.com/vi/TksKBqPxWvQ/hqdefault.jpg"
-          }
+            "videoId": "GsbBRy2OE90",
+            "sourceName": "Outdoor walking stride only · 10s · Healthmantics",
+            "sourceUrl": "https://www.youtube.com/shorts/GsbBRy2OE90",
+            "thumbnailUrl": "https://i.ytimg.com/vi/GsbBRy2OE90/hqdefault.jpg"
+          },
+          "prescription": "Walk for 20:00 on a flat route or treadmill. Start gradually and keep a pace that lets you speak a full sentence without a breath break."
         }
       ]
     }
   ],
-  "totalSeconds": 2265,
-  "additionalTitle": "STRENGTH A AND CARRY",
+  "totalSeconds": 3150,
+  "additionalTitle": "STRENGTH A + WALK",
   "levels": {
-    "floor": "10:00 instead: 1:45 easy right-lead steps + 0:15 reset; 4:00 uninterrupted southpaw one-two exits; 0:15 to mat + 3:45 uninterrupted seated guard to base. No extra sets.",
-    "standard": "37:45 · includes setup, the power-side switch, all rests and unloaded recovery.",
-    "bonus": "On each carry, note your turnaround mark. No extra round."
+    "standard": "52:30 total: 32:00 through Strength A, 0:30 transition, then 20:00 conversational walking.",
+    "floor": "10:00 instead: 1:30 easy steps and hip turns; 0:15 to mat; 4:00 continuous seated guard to base; 0:15 stand/reset; 4:00 continuous southpaw one-two and exit.",
+    "bonus": "If splitting the session, finish the planned walk later. Do not repeat the strength or skill blocks."
   },
-  "weekSummary": "December 13 prescribed a hook-to-base reset. Today the same pause checks your balance after a southpaw exit. Keep clean control before adding pace.",
+  "weekSummary": "Monday’s plan introduced the balanced exit. Today, rehearse the same balance cue from seated guard. Keep the same strength setups; no added load.",
   "martialSupplement": null,
   "strengthSlot": "A",
-  "conditioningSlot": "long-farmer-carry"
+  "conditioningSlot": "aerobic-walk"
 }
