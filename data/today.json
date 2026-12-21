@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T18:51:07.309Z",
+  "generatedAt": "2026-12-21T18:55:13.593Z",
   "templateId": "skill-turn-and-reset",
   "planId": "F4-2026-12-21-skill-turn-and-reset",
   "programVersion": "2026-12-14-v4.8",
@@ -144,10 +144,10 @@
     },
     {
       "label": "C",
-      "title": "STRENGTH B · HINGE / PULL / PUSH / ROW",
+      "title": "STRENGTH B · HINGE / PULL / PUSH",
       "role": "strength",
       "rounds": 2,
-      "effort": "Two sets of five each. Use familiar loads and leave 2–3 clean reps in reserve.",
+      "effort": "Two sets of five each. Leave 2–3 clean reps in reserve.",
       "exercises": [
         {
           "id": "STR-KB-DEADLIFT",
@@ -217,7 +217,16 @@
             "thumbnailUrl": "https://i.ytimg.com/vi/CQ3f4G_dYug/hqdefault.jpg",
             "sourceName": "Push-up · 20s · CrossFit 190"
           }
-        },
+        }
+      ]
+    },
+    {
+      "label": "D",
+      "title": "STRENGTH B · ROW",
+      "role": "strength",
+      "rounds": 2,
+      "effort": "Two sets of five. Use a familiar load.",
+      "exercises": [
         {
           "id": "STR-CHEST-SUPPORTED-DB-ROW",
           "name": "Chest-supported dumbbell row",
@@ -237,7 +246,7 @@
       ]
     },
     {
-      "label": "D",
+      "label": "E",
       "title": "CONDITIONING · CURVED TREADMILL",
       "role": "conditioning",
       "rounds": 1,
