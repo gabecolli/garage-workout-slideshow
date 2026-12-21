@@ -466,8 +466,17 @@ function makeMartialSupplementSlide(supplement) {
 function buildSlides(workout) {
   const deposits = workout.deposits || [];
   const overviewPages = [];
-  for (let index = 0; index < deposits.length; index += 3) {
-    overviewPages.push(deposits.slice(index, index + 3));
+  // Keep the overview readable without limiting the actual workout.
+  const overviewBlocks = deposits.flatMap(deposit => {
+    if (deposit.exercises.length <= 3) return [deposit];
+    const pages = [];
+    for (let index = 0; index < deposit.exercises.length; index += 3) {
+      pages.push({ ...deposit, exercises: deposit.exercises.slice(index, index + 3) });
+    }
+    return pages;
+  });
+  for (let index = 0; index < overviewBlocks.length; index += 3) {
+    overviewPages.push(overviewBlocks.slice(index, index + 3));
   }
   const nextSlides = overviewPages.map((page, index) =>
     makeOverview(workout, page, index, overviewPages.length),
@@ -526,8 +535,8 @@ function validateWorkout(workout) {
   }
   if (workout.ignition) validateTimedMovement(workout.ignition, "Ignition");
   for (const deposit of workout.deposits) {
-    if (!Array.isArray(deposit.exercises) || deposit.exercises.length < 1 || deposit.exercises.length > 3) {
-      throw new Error("Each block must contain one to three exercises");
+    if (!Array.isArray(deposit.exercises) || deposit.exercises.length < 1) {
+      throw new Error("Each block must contain at least one exercise");
     }
     if (!Number.isInteger(deposit.rounds) || deposit.rounds < 1 || deposit.rounds > 5) {
       throw new Error("Deposit rounds must be between one and five");
