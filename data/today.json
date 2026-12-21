@@ -1,13 +1,13 @@
 {
   "schemaVersion": 4,
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T16:03:59.412Z",
-  "templateId": "skill-recover-your-base",
-  "planId": "F4-2026-12-19-skill-recover-your-base",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T18:51:07.309Z",
+  "templateId": "skill-turn-and-reset",
+  "planId": "F4-2026-12-21-skill-turn-and-reset",
   "programVersion": "2026-12-14-v4.8",
-  "title": "FIGHTER · RECOVER YOUR BASE",
-  "featuredMode": "DopaMINEO · southpaw boxing · half-butterfly · Strength B · farmer carries",
-  "emphasis": "Recover your stance on your feet and your knee position on the mat before starting again.",
+  "title": "FIGHTER · TURN AND RESET",
+  "featuredMode": "DopaMINEO · boxing · judo footwork · half-butterfly · Strength B · treadmill intervals",
+  "emphasis": "Keep the rounds moving without rushing your footwork or strength reps.",
   "ignition": {
     "id": "PREP-STANCE-HINGE",
     "name": "Stance, hips and hinge warm-up",
@@ -82,14 +82,30 @@
     },
     {
       "label": "B",
-      "title": "SKILL · RECOVER YOUR BASE",
+      "title": "SKILL · TURN AND RESET",
       "role": "skill",
       "rounds": 1,
-      "effort": "Keep both sport blocks continuous. Switch sides once on the mat.",
+      "effort": "Continuous boxing and mat blocks; switch sides only once on the mat.",
       "exercises": [
         {
-          "id": "SKILL-SP-CROSS-RESET",
-          "name": "Southpaw one-two: step out in stance",
+          "id": "SKILL-JUDO-SOLO-TURN",
+          "name": "Judo turn-in footwork (solo)",
+          "reps": "TIMED",
+          "timeSeconds": 180,
+          "time": "3:00",
+          "timerMode": "exercise",
+          "setupSeconds": 10,
+          "restSeconds": 15,
+          "category": "martial",
+          "equipment": "Mat",
+          "cue": "Finish balanced before resetting.",
+          "prescription": "Three continuous minutes of familiar unloaded turn-in footwork on the mat, alternating leads at your own pace. No partner, resistance or throw.",
+          "home": "Three continuous minutes of familiar unloaded turn-in footwork on the mat, alternating leads at your own pace. No partner, resistance or throw.",
+          "away": "Three continuous minutes of familiar unloaded turn-in footwork on the mat, alternating leads at your own pace. No partner, resistance or throw."
+        },
+        {
+          "id": "SKILL-BOX-ANGLE-RESET",
+          "name": "Boxing: one-two and angle reset",
           "category": "conditioning",
           "reps": "TIMED",
           "timeSeconds": 300,
@@ -97,18 +113,11 @@
           "timerMode": "exercise",
           "setupSeconds": 0,
           "restSeconds": 20,
-          "home": "Five continuous minutes of southpaw shadowboxing or light bag work. Use easy jab–cross resets. Every few exchanges, change direction without crossing your feet. Keep the pace controlled.",
-          "prescription": "Five continuous minutes of southpaw shadowboxing or light bag work. Use easy jab–cross resets. Every few exchanges, change direction without crossing your feet. Keep the pace controlled.",
+          "home": "Five continuous minutes of shadowboxing or light bag work. Alternate a one-two and a footwork reset. Keep the hands relaxed and finish each exchange balanced.",
+          "prescription": "Five continuous minutes of shadowboxing or light bag work. Alternate a one-two and a footwork reset. Keep the hands relaxed and finish each exchange balanced.",
           "away": "Shadow the same pattern without contact.",
-          "cue": "Change direction and settle in stance.",
-          "equipment": "Open floor or bag",
-          "media": {
-            "type": "youtube",
-            "videoId": "JJC79nMRft8",
-            "sourceName": "Southpaw shadowboxing rhythm only · 14s · Box For Sobriety",
-            "sourceUrl": "https://www.youtube.com/shorts/JJC79nMRft8",
-            "thumbnailUrl": "https://i.ytimg.com/vi/JJC79nMRft8/hqdefault.jpg"
-          }
+          "cue": "Move at a pace that lets you reset in stance.",
+          "equipment": "Open floor or bag"
         },
         {
           "id": "SKILL-HALF-BUTTERFLY-RESET",
@@ -122,8 +131,8 @@
           "category": "martial",
           "equipment": "Mat",
           "cue": "Create room first; don’t force your knee.",
-          "prescription": "Three uninterrupted minutes per side. Solo on the mat: hip-escape, bring the knee back in front, rehearse the half-butterfly hook position, then reset. Switch sides once. No rep count.",
-          "home": "Three uninterrupted minutes per side. Solo on the mat: hip-escape, bring the knee back in front, rehearse the half-butterfly hook position, then reset. Switch sides once. No rep count.",
+          "prescription": "Three uninterrupted minutes per side. On the mat, rehearse the familiar half-butterfly sequence and reset. Alternate between regaining your base and following the movement to a balanced top position without impact. Switch sides once.",
+          "home": "Three uninterrupted minutes per side. On the mat, rehearse the familiar half-butterfly sequence and reset. Alternate between regaining your base and following the movement to a balanced top position without impact. Switch sides once.",
           "away": "Same sequence on a padded surface.",
           "sideMode": "per-side",
           "sideCount": 2,
@@ -135,10 +144,10 @@
     },
     {
       "label": "C",
-      "title": "STRENGTH B · HINGE / PULL / PUSH",
+      "title": "STRENGTH B · HINGE / PULL / PUSH / ROW",
       "role": "strength",
       "rounds": 2,
-      "effort": "Two rounds, five reps per lift. Keep setup and resistance repeatable.",
+      "effort": "Two sets of five each. Use familiar loads and leave 2–3 clean reps in reserve.",
       "exercises": [
         {
           "id": "STR-KB-DEADLIFT",
@@ -208,44 +217,60 @@
             "thumbnailUrl": "https://i.ytimg.com/vi/CQ3f4G_dYug/hqdefault.jpg",
             "sourceName": "Push-up · 20s · CrossFit 190"
           }
+        },
+        {
+          "id": "STR-CHEST-SUPPORTED-DB-ROW",
+          "name": "Chest-supported dumbbell row",
+          "reps": "2 sets × 5 reps",
+          "timeSeconds": 35,
+          "time": "0:35",
+          "timerMode": "exercise",
+          "setupSeconds": 15,
+          "restSeconds": 70,
+          "category": "strength",
+          "equipment": "Adjustable bench and dumbbells",
+          "cue": "Move the weights without lifting your chest off the bench.",
+          "prescription": "Five controlled reps with a familiar load, leaving 2–3 reps in reserve. The 35s window is pacing only; rest 70s.",
+          "home": "Five controlled reps with a familiar load, leaving 2–3 reps in reserve. The 35s window is pacing only; rest 70s.",
+          "away": "Five controlled reps with a familiar load, leaving 2–3 reps in reserve. The 35s window is pacing only; rest 70s."
         }
       ]
     },
     {
       "label": "D",
-      "title": "CONDITIONING · FARMER CARRIES",
+      "title": "CONDITIONING · CURVED TREADMILL",
       "role": "conditioning",
-      "rounds": 3,
-      "effort": "Cover ground at a steady pace. Track time and load per hand.",
+      "rounds": 1,
+      "effort": "Six controlled pickups, never a max sprint.",
       "exercises": [
         {
-          "id": "COND-DB-FARMER-CARRY",
-          "name": "Dumbbell farmer carry",
+          "id": "COND-TREADMILL-PICKUPS",
+          "name": "TrueForm intervals",
           "reps": "TIMED",
-          "timeSeconds": 75,
-          "time": "1:15",
+          "timeSeconds": 360,
+          "time": "6:00",
           "timerMode": "exercise",
           "setupSeconds": 15,
-          "restSeconds": 60,
+          "restSeconds": 0,
           "category": "conditioning",
-          "equipment": "Pair of dumbbells + clear path",
-          "cue": "Walk tall; set the weights down if your grip starts opening.",
-          "prescription": "Three 75-second walks at a steady pace with 60 seconds to recover. Choose a familiar pair you can hold without leaning. Log time, per-hand load and distance if measured.",
-          "home": "Three 75-second walks at a steady pace with 60 seconds to recover. Choose a familiar pair you can hold without leaning. Log time, per-hand load and distance if measured.",
-          "away": "Use a safe clear route and matching weights, or omit."
+          "equipment": "TrueForm curved treadmill",
+          "cue": "Stay smooth and in control as speed changes.",
+          "prescription": "Six times: 20 seconds brisk and controlled, then 40 seconds easy walking. Start the first pickup conservatively. The timer marks the entire six-minute block.",
+          "home": "Six times: 20 seconds brisk and controlled, then 40 seconds easy walking. Start the first pickup conservatively. The timer marks the entire six-minute block.",
+          "away": "Six times: 20 seconds brisk and controlled, then 40 seconds easy walking. Start the first pickup conservatively. The timer marks the entire six-minute block."
         }
       ]
     }
   ],
-  "totalSeconds": 2355,
-  "additionalTitle": "STRENGTH B + FARMER CARRIES",
+  "totalSeconds": 2740,
+  "additionalTitle": "STRENGTH B + TREADMILL INTERVALS",
   "levels": {
-    "standard": "39:15 · includes setup, switches and rests.",
+    "standard": "45:40 · includes setup, switches and rests.",
     "floor": "10:00 instead: 1:15 moving warm-up, 3:00 continuous shadowboxing, 0:15 to the mat, 2:40 half-butterfly per side and 0:10 to switch.",
-    "bonus": "If you track carry distance, record it without adding a fourth set."
+    "bonus": "No extra sets needed; log reps, load and time as performed."
   },
-  "weekSummary": "Continue the balance work from the prior plan. Add time on each side of half-butterfly without raising the strength prescription.",
+  "weekSummary": "Keep Strength B at the same loads and setup until a completed exposure is logged. Live classes are separate.",
   "martialSupplement": null,
   "strengthSlot": "B",
-  "conditioningSlot": "carry"
+  "conditioningSlot": "intervals"
 }
